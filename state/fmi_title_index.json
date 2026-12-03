@@ -1,11 +1,95 @@
 {
-  "refreshed_at": "2026-12-01T19:16:05.486663+00:00",
+  "refreshed_at": "2026-12-03T00:28:54.323051+00:00",
   "titles": [
+    {
+      "url": "https://www.futuremarketinsights.com/reports/3d-woven-composites-market",
+      "title": "3d woven composites market",
+      "normalized_title": "3d woven composites",
+      "singular_title": "3d woven composite"
+    },
     {
       "url": "https://www.futuremarketinsights.com/reports/slat-wall-panel-market",
       "title": "slat wall panel market",
       "normalized_title": "slat wall panel",
       "singular_title": "slat wall panel"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/custom-chemical-manufacturing-market",
+      "title": "custom chemical manufacturing market",
+      "normalized_title": "custom chemical manufacturing",
+      "singular_title": "custom chemical manufacturing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/decoupling-membrane-market",
+      "title": "decoupling membrane market",
+      "normalized_title": "decoupling membrane",
+      "singular_title": "decoupling membrane"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/drinking-water-adsorbents-market",
+      "title": "drinking water adsorbents market",
+      "normalized_title": "drinking water adsorbents",
+      "singular_title": "drinking water adsorbent"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/effective-microorganisms-market",
+      "title": "effective microorganisms market",
+      "normalized_title": "effective microorganisms",
+      "singular_title": "effective microorganism"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/electric-field-responsive-polymers-market",
+      "title": "electric field responsive polymers market",
+      "normalized_title": "electric field responsive polymers",
+      "singular_title": "electric field responsive polymer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/enzyme-responsive-biodegradable-polymers-market",
+      "title": "enzyme responsive biodegradable polymers market",
+      "normalized_title": "enzyme responsive biodegradable polymers",
+      "singular_title": "enzyme responsive biodegradable polymer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/explosives-and-pyrotechnics-market",
+      "title": "explosives and pyrotechnics market",
+      "normalized_title": "explosives pyrotechnics",
+      "singular_title": "explosive pyrotechnic"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flame-retardant-3d-printing-polymers-market",
+      "title": "flame retardant 3d printing polymers market",
+      "normalized_title": "flame retardant 3d printing polymers",
+      "singular_title": "flame retardant 3d printing polymer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fungi-based-alternative-materials-market",
+      "title": "fungi based alternative materials market",
+      "normalized_title": "fungi based alternative materials",
+      "singular_title": "fungi based alternative material"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/geranium-oil-market",
+      "title": "geranium oil market",
+      "normalized_title": "geranium oil",
+      "singular_title": "geranium oil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/glycerol-derivatives-market",
+      "title": "glycerol derivatives market",
+      "normalized_title": "glycerol derivatives",
+      "singular_title": "glycerol derivative"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/green-mold-additives-market",
+      "title": "green mold additives market",
+      "normalized_title": "green mold additives",
+      "singular_title": "green mold additive"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/heat-treated-steel-plates-market",
+      "title": "heat treated steel plates market",
+      "normalized_title": "heat treated steel plates",
+      "singular_title": "heat treated steel plate"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/zirconium-tubes-and-rods-market",
@@ -25394,6 +25478,66 @@
       "singular_title": "middle east 3d printing material"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/web-application-firewall-market",
+      "title": "web application firewall market",
+      "normalized_title": "web application firewall",
+      "singular_title": "web application firewall"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/loyalty-management-market",
+      "title": "loyalty management market",
+      "normalized_title": "loyalty management",
+      "singular_title": "loyalty management"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/risk-analytics-market",
+      "title": "risk analytics market",
+      "normalized_title": "risk analytics",
+      "singular_title": "risk analytic"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/secure-access-service-edge-market",
+      "title": "secure access service edge market",
+      "normalized_title": "secure access service edge",
+      "singular_title": "secure access service edge"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/optical-transceiver-market",
+      "title": "optical transceiver market",
+      "normalized_title": "optical transceiver",
+      "singular_title": "optical transceiver"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/data-center-cooling-market",
+      "title": "data center cooling market",
+      "normalized_title": "data center cooling",
+      "singular_title": "data center cooling"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/application-security-market",
+      "title": "application security market",
+      "normalized_title": "application security",
+      "singular_title": "application security"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/artificial-general-intelligence-market",
+      "title": "artificial general intelligence market",
+      "normalized_title": "artificial general intelligence",
+      "singular_title": "artificial general intelligence"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/application-modernization-services-market",
+      "title": "application modernization services market",
+      "normalized_title": "application modernization services",
+      "singular_title": "application modernization service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/single-pair-ethernet-market",
+      "title": "single pair ethernet market",
+      "normalized_title": "single pair ethernet",
+      "singular_title": "single pair ethernet"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/enterprise-metaverse-market",
       "title": "enterprise metaverse market",
       "normalized_title": "enterprise metaverse",
@@ -25602,6 +25746,12 @@
       "title": "email security market",
       "normalized_title": "email security",
       "singular_title": "email security"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/crypto-atm-market",
+      "title": "crypto atm market",
+      "normalized_title": "crypto atm",
+      "singular_title": "crypto atm"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/real-time-temperature-and-location-monitoring-platforms-for-cold-chain-market",
@@ -49400,6 +49550,30 @@
       "singular_title": "russian it software service"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/furnace-brazing-services-market",
+      "title": "furnace brazing services market",
+      "normalized_title": "furnace brazing services",
+      "singular_title": "furnace brazing service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/culvert-flow-control-gates-market",
+      "title": "culvert flow control gates market",
+      "normalized_title": "culvert flow control gates",
+      "singular_title": "culvert flow control gate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corrugated-plate-interceptors-market",
+      "title": "corrugated plate interceptors market",
+      "normalized_title": "corrugated plate interceptors",
+      "singular_title": "corrugated plate interceptor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/offshore-substations-market",
+      "title": "offshore substations market",
+      "normalized_title": "offshore substations",
+      "singular_title": "offshore substation"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/lagoon-mixers-market",
       "title": "lagoon mixers market",
       "normalized_title": "lagoon mixers",
@@ -69560,6 +69734,24 @@
       "singular_title": "level measuring instrument"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/bead-wire-market",
+      "title": "bead wire market",
+      "normalized_title": "bead wire",
+      "singular_title": "bead wire"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/luxury-shuttle-bus-market",
+      "title": "luxury shuttle bus market",
+      "normalized_title": "luxury shuttle bus",
+      "singular_title": "luxury shuttle bus"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/orbital-propellant-depot-market",
+      "title": "orbital propellant depot market",
+      "normalized_title": "orbital propellant depot",
+      "singular_title": "orbital propellant depot"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/control-moment-gyroscopes-market",
       "title": "control moment gyroscopes market",
       "normalized_title": "control moment gyroscopes",
@@ -84908,6 +85100,12 @@
       "singular_title": "automotive bearing"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/liposomes-market",
+      "title": "liposomes market",
+      "normalized_title": "liposomes",
+      "singular_title": "liposome"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/residency-by-investment-market",
       "title": "residency by investment market",
       "normalized_title": "residency by investment",
@@ -90648,12 +90846,6 @@
       "title": "sucrose stearate market",
       "normalized_title": "sucrose stearate",
       "singular_title": "sucrose stearate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/liposomes-market",
-      "title": "liposomes market",
-      "normalized_title": "liposomes",
-      "singular_title": "liposome"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/lauryl-glucoside-market",
@@ -100050,6 +100242,42 @@
       "title": "india pou water purifier market",
       "normalized_title": "india pou water purifier",
       "singular_title": "india pou water purifier"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ready-to-drink-mocktails-market",
+      "title": "ready to drink mocktails market",
+      "normalized_title": "ready drink mocktails",
+      "singular_title": "ready drink mocktail"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/luxury-wines-and-spirits-market",
+      "title": "luxury wines and spirits market",
+      "normalized_title": "luxury wines spirits",
+      "singular_title": "luxury wine spirit"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ketogenic-diet-market",
+      "title": "ketogenic diet market",
+      "normalized_title": "ketogenic diet",
+      "singular_title": "ketogenic diet"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/organic-banana-market",
+      "title": "organic banana market",
+      "normalized_title": "organic banana",
+      "singular_title": "organic banana"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/potato-yam-derivatives-market",
+      "title": "potato yam derivatives market",
+      "normalized_title": "potato yam derivatives",
+      "singular_title": "potato yam derivative"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/processed-mango-products-market",
+      "title": "processed mango products market",
+      "normalized_title": "processed mango products",
+      "singular_title": "processed mango product"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/lectin-free-prepared-meals-market",
@@ -129344,6 +129572,12 @@
       "singular_title": "mena nutraceutical"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/multiple-cropping-market",
+      "title": "multiple cropping market",
+      "normalized_title": "multiple cropping",
+      "singular_title": "multiple cropping"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/cross-border-workforce-and-migration-solutions-market",
       "title": "cross border workforce and migration solutions market",
       "normalized_title": "cross border workforce migration solutions",
@@ -131034,6 +131268,18 @@
       "title": "soil testing inspection and certification market",
       "normalized_title": "soil testing inspection certification",
       "singular_title": "soil testing inspection certification"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/power-to-gas-market",
+      "title": "power to gas market",
+      "normalized_title": "power gas",
+      "singular_title": "power gas"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nitrogen-pumping-skids-market",
+      "title": "nitrogen pumping skids market",
+      "normalized_title": "nitrogen pumping skids",
+      "singular_title": "nitrogen pumping skid"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/modular-gas-processing-plants-market",
@@ -136044,6 +136290,24 @@
       "title": "asia pacific upstream oil and gas services market",
       "normalized_title": "asia pacific upstream oil gas services",
       "singular_title": "asia pacific upstream oil gas service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/silver-wound-dressing-market",
+      "title": "silver wound dressing market",
+      "normalized_title": "silver wound dressing",
+      "singular_title": "silver wound dressing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/scopolamine-market",
+      "title": "scopolamine market",
+      "normalized_title": "scopolamine",
+      "singular_title": "scopolamine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/sober-living-homes-market",
+      "title": "sober living homes market",
+      "normalized_title": "sober living homes",
+      "singular_title": "sober living home"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/fetal-bovine-serum-market",
@@ -166238,6 +166502,12 @@
       "singular_title": "china first aid"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/corporate-travel-security-market",
+      "title": "corporate travel security market",
+      "normalized_title": "corporate travel security",
+      "singular_title": "corporate travel security"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/salt-harvesting-tours-market",
       "title": "salt harvesting tours market",
       "normalized_title": "salt harvesting tours",
@@ -168780,6 +169050,12 @@
       "title": "tourist disaster response assistance",
       "normalized_title": "tourist disaster response assistance",
       "singular_title": "tourist disaster response assistance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/monoblock-filler-cappers-market",
+      "title": "monoblock filler cappers market",
+      "normalized_title": "monoblock filler cappers",
+      "singular_title": "monoblock filler capper"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/stirrer-market",
@@ -195794,6 +196070,12 @@
       "singular_title": "flexible bottle"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/aav-capsid-content-analysis-market",
+      "title": "aav capsid content analysis market",
+      "normalized_title": "aav capsid content",
+      "singular_title": "aav capsid content"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/education-microscope-market",
       "title": "education microscope market",
       "normalized_title": "education microscope",
@@ -200346,6 +200628,12 @@
       "title": "laboratory ovens market",
       "normalized_title": "laboratory ovens",
       "singular_title": "laboratory oven"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-waste-smart-scales-market",
+      "title": "food waste smart scales market",
+      "normalized_title": "food waste smart scales",
+      "singular_title": "food waste smart scale"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/restaurant-equipment-market",
