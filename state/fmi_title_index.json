@@ -1,6 +1,54 @@
 {
-  "refreshed_at": "2026-12-05T10:41:47.010453+00:00",
+  "refreshed_at": "2026-12-06T10:23:02.776209+00:00",
   "titles": [
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nematicides-market",
+      "title": "nematicides market",
+      "normalized_title": "nematicides",
+      "singular_title": "nematicide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/medical-grade-silicone-market",
+      "title": "medical grade silicone market",
+      "normalized_title": "medical grade silicone",
+      "singular_title": "medical grade silicone"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/low-profile-additives-market",
+      "title": "low profile additives market",
+      "normalized_title": "low profile additives",
+      "singular_title": "low profile additive"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/iodophors-market",
+      "title": "iodophors market",
+      "normalized_title": "iodophors",
+      "singular_title": "iodophor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hempcrete-market",
+      "title": "hempcrete market",
+      "normalized_title": "hempcrete",
+      "singular_title": "hempcrete"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ph-sensitive-polymer-hydrogels-market",
+      "title": "ph sensitive polymer hydrogels market",
+      "normalized_title": "ph sensitive polymer hydrogels",
+      "singular_title": "ph sensitive polymer hydrogel"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/polypyrrole-bioelectronics-market",
+      "title": "polypyrrole bioelectronics market",
+      "normalized_title": "polypyrrole bioelectronics",
+      "singular_title": "polypyrrole bioelectronic"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/plastics-in-personalized-drug-delivery-systems-market",
+      "title": "plastics in personalized drug delivery systems market",
+      "normalized_title": "plastics personalized drug delivery systems",
+      "singular_title": "plastic personalized drug delivery system"
+    },
     {
       "url": "https://www.futuremarketinsights.com/reports/zero-waste-chemical-manufacturing-market",
       "title": "zero waste chemical manufacturing market",
@@ -25904,6 +25952,114 @@
       "singular_title": "middle east 3d printing material"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/frame-grabber-market",
+      "title": "frame grabber market",
+      "normalized_title": "frame grabber",
+      "singular_title": "frame grabber"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/intelligent-document-processing-market",
+      "title": "intelligent document processing market",
+      "normalized_title": "intelligent document processing",
+      "singular_title": "intelligent document processing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gunshot-detection-systems-market",
+      "title": "gunshot detection systems market",
+      "normalized_title": "gunshot detection systems",
+      "singular_title": "gunshot detection system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/mobile-satellite-services-market",
+      "title": "mobile satellite services market",
+      "normalized_title": "mobile satellite services",
+      "singular_title": "mobile satellite service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/data-quality-tools-market",
+      "title": "data quality tools market",
+      "normalized_title": "data quality tools",
+      "singular_title": "data quality tool"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/disaster-preparedness-system-market",
+      "title": "disaster preparedness system market",
+      "normalized_title": "disaster preparedness system",
+      "singular_title": "disaster preparedness system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/data-annotation-tools-market",
+      "title": "data annotation tools market",
+      "normalized_title": "data annotation tools",
+      "singular_title": "data annotation tool"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corporate-social-responsibility-software-market",
+      "title": "corporate social responsibility software market",
+      "normalized_title": "corporate social responsibility software",
+      "singular_title": "corporate social responsibility software"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/content-moderation-services-market",
+      "title": "content moderation services market",
+      "normalized_title": "content moderation services",
+      "singular_title": "content moderation service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/content-recommendation-engine-market",
+      "title": "content recommendation engine market",
+      "normalized_title": "content recommendation engine",
+      "singular_title": "content recommendation engine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/advanced-ic-substrates-market",
+      "title": "advanced ic substrates market",
+      "normalized_title": "advanced ic substrates",
+      "singular_title": "advanced ic substrate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/attack-surface-management-market",
+      "title": "attack surface management market",
+      "normalized_title": "attack surface management",
+      "singular_title": "attack surface management"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/container-and-kubernetes-security-market",
+      "title": "container and kubernetes security market",
+      "normalized_title": "container kubernetes security",
+      "singular_title": "container kubernete security"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/consumer-biometrics-market",
+      "title": "consumer biometrics market",
+      "normalized_title": "consumer biometrics",
+      "singular_title": "consumer biometric"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/connected-retail-market",
+      "title": "connected retail market",
+      "normalized_title": "connected retail",
+      "singular_title": "connected retail"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/configuration-management-market",
+      "title": "configuration management market",
+      "normalized_title": "configuration management",
+      "singular_title": "configuration management"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/conductive-polymer-capacitor-market",
+      "title": "conductive polymer capacitor market",
+      "normalized_title": "conductive polymer capacitor",
+      "singular_title": "conductive polymer capacitor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/communication-software-market",
+      "title": "communication software market",
+      "normalized_title": "communication software",
+      "singular_title": "communication software"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/web-hosting-services-market",
       "title": "web hosting services market",
       "normalized_title": "web hosting services",
@@ -26420,10 +26576,28 @@
       "singular_title": "email security"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/reinforcement-learning-market",
+      "title": "reinforcement learning market",
+      "normalized_title": "reinforcement learning",
+      "singular_title": "reinforcement learning"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/crypto-atm-market",
       "title": "crypto atm market",
       "normalized_title": "crypto atm",
       "singular_title": "crypto atm"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/prompt-engineering-market",
+      "title": "prompt engineering market",
+      "normalized_title": "prompt engineering",
+      "singular_title": "prompt engineering"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/exascale-computing-market",
+      "title": "exascale computing market",
+      "normalized_title": "exascale computing",
+      "singular_title": "exascale computing"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/real-time-temperature-and-location-monitoring-platforms-for-cold-chain-market",
@@ -50220,6 +50394,60 @@
       "title": "russian it software and services market",
       "normalized_title": "russian it software services",
       "singular_title": "russian it software service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/temporary-guardrail-market",
+      "title": "temporary guardrail market",
+      "normalized_title": "temporary guardrail",
+      "singular_title": "temporary guardrail"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rubber-tired-gantry-crane-market",
+      "title": "rubber tired gantry crane market",
+      "normalized_title": "rubber tired gantry crane",
+      "singular_title": "rubber tired gantry crane"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hidden-deck-fastener-market",
+      "title": "hidden deck fastener market",
+      "normalized_title": "hidden deck fastener",
+      "singular_title": "hidden deck fastener"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/excavator-quick-coupler-market",
+      "title": "excavator quick coupler market",
+      "normalized_title": "excavator quick coupler",
+      "singular_title": "excavator quick coupler"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/circulating-fluidized-bed-boiler-market",
+      "title": "circulating fluidized bed boiler market",
+      "normalized_title": "circulating fluidized bed boiler",
+      "singular_title": "circulating fluidized bed boiler"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/battery-operated-rebar-tying-machine-market",
+      "title": "battery operated rebar tying machine market",
+      "normalized_title": "battery operated rebar tying machine",
+      "singular_title": "battery operated rebar tying machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/atmospheric-plasma-technology-market",
+      "title": "atmospheric plasma technology market",
+      "normalized_title": "atmospheric plasma technology",
+      "singular_title": "atmospheric plasma technology"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/air-cooled-chillers-market",
+      "title": "air cooled chillers market",
+      "normalized_title": "air cooled chillers",
+      "singular_title": "air cooled chiller"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ai-based-electrical-switchgear-market",
+      "title": "ai based electrical switchgear market",
+      "normalized_title": "ai based electrical switchgear",
+      "singular_title": "ai based electrical switchgear"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/pharmaceutical-manufacturing-cold-storage-market",
@@ -85976,6 +86204,84 @@
       "singular_title": "automotive bearing"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/electric-guitar-pickup-market",
+      "title": "electric guitar pickup market",
+      "normalized_title": "electric guitar pickup",
+      "singular_title": "electric guitar pickup"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/trading-card-games-market",
+      "title": "trading card games market",
+      "normalized_title": "trading card games",
+      "singular_title": "trading card game"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hosiery-market",
+      "title": "hosiery market",
+      "normalized_title": "hosiery",
+      "singular_title": "hosiery"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hair-color-spray-market",
+      "title": "hair color spray market",
+      "normalized_title": "hair color spray",
+      "singular_title": "hair color spray"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/drip-coffee-maker-market",
+      "title": "drip coffee maker market",
+      "normalized_title": "drip coffee maker",
+      "singular_title": "drip coffee maker"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/microinsurance-market",
+      "title": "microinsurance market",
+      "normalized_title": "microinsurance",
+      "singular_title": "microinsurance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/credit-monitoring-services-market",
+      "title": "credit monitoring services market",
+      "normalized_title": "credit monitoring services",
+      "singular_title": "credit monitoring service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corporate-bond-issuance-market",
+      "title": "corporate bond issuance market",
+      "normalized_title": "corporate bond issuance",
+      "singular_title": "corporate bond issuance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/consumer-electronics-repair-and-maintenance-market",
+      "title": "consumer electronics repair and maintenance market",
+      "normalized_title": "consumer electronics repair maintenance",
+      "singular_title": "consumer electronic repair maintenance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/laptop-messenger-bags-market",
+      "title": "laptop messenger bags market",
+      "normalized_title": "laptop messenger bags",
+      "singular_title": "laptop messenger bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pro-aging-aesthetic-market",
+      "title": "pro aging aesthetic market",
+      "normalized_title": "pro aging aesthetic",
+      "singular_title": "pro aging aesthetic"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cosmetic-bioactive-ingredients-market",
+      "title": "cosmetic bioactive ingredients market",
+      "normalized_title": "cosmetic bioactive ingredients",
+      "singular_title": "cosmetic bioactive ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/consumer-electronics-repair-maintenance-market",
+      "title": "consumer electronics repair maintenance market",
+      "normalized_title": "consumer electronics repair maintenance",
+      "singular_title": "consumer electronic repair maintenance"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/consumer-audio-market",
       "title": "consumer audio market",
       "normalized_title": "consumer audio",
@@ -86664,6 +86970,12 @@
       "title": "remittance market",
       "normalized_title": "remittance",
       "singular_title": "remittance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nonstick-cookware-market",
+      "title": "nonstick cookware market",
+      "normalized_title": "nonstick cookware",
+      "singular_title": "nonstick cookware"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/ceramic-travel-mug-market",
@@ -101448,6 +101760,36 @@
       "title": "india pou water purifier market",
       "normalized_title": "india pou water purifier",
       "singular_title": "india pou water purifier"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bergamot-extract-market",
+      "title": "bergamot extract market",
+      "normalized_title": "bergamot extract",
+      "singular_title": "bergamot extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gaba-infused-drinks-market",
+      "title": "gaba infused drinks market",
+      "normalized_title": "gaba infused drinks",
+      "singular_title": "gaba infused drink"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/precision-fermented-functional-lipids-market",
+      "title": "precision fermented functional lipids market",
+      "normalized_title": "precision fermented functional lipids",
+      "singular_title": "precision fermented functional lipid"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stock-cubes-market",
+      "title": "stock cubes market",
+      "normalized_title": "stock cubes",
+      "singular_title": "stock cube"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/couscous-market",
+      "title": "couscous market",
+      "normalized_title": "couscous",
+      "singular_title": "couscous"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/height-growth-supplements-market",
@@ -119504,12 +119846,6 @@
       "singular_title": "animal peptide"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/stock-cubes-market",
-      "title": "stock cubes market",
-      "normalized_title": "stock cubes",
-      "singular_title": "stock cube"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/north-america-licorice-extract-market",
       "title": "north america licorice extract market",
       "normalized_title": "north america licorice extract",
@@ -120072,12 +120408,6 @@
       "title": "nutricosmetic ingredients market",
       "normalized_title": "nutricosmetic ingredients",
       "singular_title": "nutricosmetic ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/gaba-infused-drinks-market",
-      "title": "gaba infused drinks market",
-      "normalized_title": "gaba infused drinks",
-      "singular_title": "gaba infused drink"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/sensory-modifiers-market",
@@ -121112,12 +121442,6 @@
       "singular_title": "flavor pharmaceutical healthcare application"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/bergamot-extract-market",
-      "title": "bergamot extract market",
-      "normalized_title": "bergamot extract",
-      "singular_title": "bergamot extract"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/bambara-beans-market",
       "title": "bambara beans market",
       "normalized_title": "bambara beans",
@@ -121254,12 +121578,6 @@
       "title": "organic lamb market",
       "normalized_title": "organic lamb",
       "singular_title": "organic lamb"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/precision-fermented-functional-lipids-market",
-      "title": "precision fermented functional lipids market",
-      "normalized_title": "precision fermented functional lipids",
-      "singular_title": "precision fermented functional lipid"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/beauty-from-within-drinks-market",
@@ -130850,6 +131168,42 @@
       "singular_title": "mena nutraceutical"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/knowledge-process-outsourcing-market",
+      "title": "knowledge process outsourcing market",
+      "normalized_title": "knowledge process outsourcing",
+      "singular_title": "knowledge process outsourcing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/online-movie-ticketing-services-market",
+      "title": "online movie ticketing services market",
+      "normalized_title": "online movie ticketing services",
+      "singular_title": "online movie ticketing service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/coding-bootcamp-market",
+      "title": "coding bootcamp market",
+      "normalized_title": "coding bootcamp",
+      "singular_title": "coding bootcamp"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/asbestos-abatement-services-market",
+      "title": "asbestos abatement services market",
+      "normalized_title": "asbestos abatement services",
+      "singular_title": "asbesto abatement service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corporate-workforce-development-training-market",
+      "title": "corporate workforce development training market",
+      "normalized_title": "corporate workforce development training",
+      "singular_title": "corporate workforce development training"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/construction-waste-management-market",
+      "title": "construction waste management market",
+      "normalized_title": "construction waste management",
+      "singular_title": "construction waste management"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/shooting-ranges-market",
       "title": "shooting ranges market",
       "normalized_title": "shooting ranges",
@@ -132600,6 +132954,12 @@
       "title": "soil testing inspection and certification market",
       "normalized_title": "soil testing inspection certification",
       "singular_title": "soil testing inspection certification"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/oil-and-gas-pipeline-leak-detection-market",
+      "title": "oil and gas pipeline leak detection market",
+      "normalized_title": "oil gas pipeline leak detection",
+      "singular_title": "oil gas pipeline leak detection"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/copper-stranded-wire-market",
@@ -137670,6 +138030,252 @@
       "title": "asia pacific upstream oil and gas services market",
       "normalized_title": "asia pacific upstream oil gas services",
       "singular_title": "asia pacific upstream oil gas service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/urea-breath-testing-market",
+      "title": "urea breath testing market",
+      "normalized_title": "urea breath testing",
+      "singular_title": "urea breath testing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/neuroendovascular-coil-market",
+      "title": "neuroendovascular coil market",
+      "normalized_title": "neuroendovascular coil",
+      "singular_title": "neuroendovascular coil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/microcarrier-beads-market",
+      "title": "microcarrier beads market",
+      "normalized_title": "microcarrier beads",
+      "singular_title": "microcarrier bead"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/neurocognitive-assessment-and-rehabilitation-market",
+      "title": "neurocognitive assessment and rehabilitation market",
+      "normalized_title": "neurocognitive assessment rehabilitation",
+      "singular_title": "neurocognitive assessment rehabilitation"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/antithrombin-market",
+      "title": "antithrombin market",
+      "normalized_title": "antithrombin",
+      "singular_title": "antithrombin"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/neovaginal-surgery-market",
+      "title": "neovaginal surgery market",
+      "normalized_title": "neovaginal surgery",
+      "singular_title": "neovaginal surgery"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/neglected-tropical-diseases-diagnosis-market",
+      "title": "neglected tropical diseases diagnosis market",
+      "normalized_title": "neglected tropical diseases diagnosis",
+      "singular_title": "neglected tropical disease diagnosis"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/sirna-chemical-linkers-and-reagents-market",
+      "title": "sirna chemical linkers and reagents market",
+      "normalized_title": "sirna chemical linkers reagents",
+      "singular_title": "sirna chemical linker reagent"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/natural-and-alternative-veterinary-health-products-market",
+      "title": "natural and alternative veterinary health products market",
+      "normalized_title": "natural alternative veterinary health products",
+      "singular_title": "natural alternative veterinary health product"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/multimodal-spatial-biology-analysis-platforms-market",
+      "title": "multimodal spatial biology analysis platforms market",
+      "normalized_title": "multimodal spatial biology platforms",
+      "singular_title": "multimodal spatial biology platform"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/mrna-therapeutics-contract-development-and-manufacturing-organization-market",
+      "title": "mrna therapeutics contract development and manufacturing organization market",
+      "normalized_title": "mrna therapeutics contract development manufacturing organization",
+      "singular_title": "mrna therapeutic contract development manufacturing organization"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/robot-assisted-endoscope-market",
+      "title": "robot assisted endoscope market",
+      "normalized_title": "robot assisted endoscope",
+      "singular_title": "robot assisted endoscope"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ipsc-derived-cardiomyocytes-market",
+      "title": "ipsc derived cardiomyocytes market",
+      "normalized_title": "ipsc derived cardiomyocytes",
+      "singular_title": "ipsc derived cardiomyocyte"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/multi-modality-aesthetic-platforms-market",
+      "title": "multi modality aesthetic platforms market",
+      "normalized_title": "multi modality aesthetic platforms",
+      "singular_title": "multi modality aesthetic platform"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/retinal-detachment-treatment-market",
+      "title": "retinal detachment treatment market",
+      "normalized_title": "retinal detachment treatment",
+      "singular_title": "retinal detachment treatment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/zinc-finger-nucleases-zfns-market",
+      "title": "zinc finger nucleases zfns market",
+      "normalized_title": "zinc finger nucleases zfns",
+      "singular_title": "zinc finger nuclease zfn"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/multi-cancer-early-detection-market",
+      "title": "multi cancer early detection market",
+      "normalized_title": "multi cancer early detection",
+      "singular_title": "multi cancer early detection"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/zilbrysq-zilucoplan-market",
+      "title": "zilbrysq zilucoplan market",
+      "normalized_title": "zilbrysq zilucoplan",
+      "singular_title": "zilbrysq zilucoplan"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/minimal-residual-disease-testing-market",
+      "title": "minimal residual disease testing market",
+      "normalized_title": "minimal residual disease testing",
+      "singular_title": "minimal residual disease testing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rapid-pathogen-detection-diagnostics-market",
+      "title": "rapid pathogen detection diagnostics market",
+      "normalized_title": "rapid pathogen detection diagnostics",
+      "singular_title": "rapid pathogen detection diagnostic"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/wound-contact-layer-dressing-market",
+      "title": "wound contact layer dressing market",
+      "normalized_title": "wound contact layer dressing",
+      "singular_title": "wound contact layer dressing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/randomization-and-trial-supply-management-market",
+      "title": "randomization and trial supply management market",
+      "normalized_title": "randomization trial supply management",
+      "singular_title": "randomization trial supply management"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/protein-detection-and-quantification-market",
+      "title": "protein detection and quantification market",
+      "normalized_title": "protein detection quantification",
+      "singular_title": "protein detection quantification"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/wound-care-centers-market",
+      "title": "wound care centers market",
+      "normalized_title": "wound care centers",
+      "singular_title": "wound care center"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/membrane-oxygenators-market",
+      "title": "membrane oxygenators market",
+      "normalized_title": "membrane oxygenators",
+      "singular_title": "membrane oxygenator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vyvgart-efgartigimod-market",
+      "title": "vyvgart efgartigimod market",
+      "normalized_title": "vyvgart efgartigimod",
+      "singular_title": "vyvgart efgartigimod"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/medical-device-design-and-development-services-market",
+      "title": "medical device design and development services market",
+      "normalized_title": "medical device design development services",
+      "singular_title": "medical device design development service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/medical-device-contract-sales-organizations-market",
+      "title": "medical device contract sales organizations market",
+      "normalized_title": "medical device contract sales organizations",
+      "singular_title": "medical device contract sale organization"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/veterinary-clostridium-vaccine-market",
+      "title": "veterinary clostridium vaccine market",
+      "normalized_title": "veterinary clostridium vaccine",
+      "singular_title": "veterinary clostridium vaccine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/measured-volume-burette-set-market",
+      "title": "measured volume burette set market",
+      "normalized_title": "measured volume burette set",
+      "singular_title": "measured volume burette set"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/prime-editing-market",
+      "title": "prime editing market",
+      "normalized_title": "prime editing",
+      "singular_title": "prime editing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/maggot-debridement-market",
+      "title": "maggot debridement market",
+      "normalized_title": "maggot debridement",
+      "singular_title": "maggot debridement"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/platysmaplasty-treatment-market",
+      "title": "platysmaplasty treatment market",
+      "normalized_title": "platysmaplasty treatment",
+      "singular_title": "platysmaplasty treatment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thoracic-surgery-devices-market",
+      "title": "thoracic surgery devices market",
+      "normalized_title": "thoracic surgery devices",
+      "singular_title": "thoracic surgery device"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/long-read-sequencing-market",
+      "title": "long read sequencing market",
+      "normalized_title": "long read sequencing",
+      "singular_title": "long read sequencing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/targeted-sequencing-and-resequencing-market",
+      "title": "targeted sequencing and resequencing market",
+      "normalized_title": "targeted sequencing resequencing",
+      "singular_title": "targeted sequencing resequencing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/plasmid-dna-manufacturing-market",
+      "title": "plasmid dna manufacturing market",
+      "normalized_title": "plasmid dna manufacturing",
+      "singular_title": "plasmid dna manufacturing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/targeted-protein-degradation-market",
+      "title": "targeted protein degradation market",
+      "normalized_title": "targeted protein degradation",
+      "singular_title": "targeted protein degradation"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ligation-devices-market",
+      "title": "ligation devices market",
+      "normalized_title": "ligation devices",
+      "singular_title": "ligation device"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/plantar-fasciitis-treatment-market",
+      "title": "plantar fasciitis treatment market",
+      "normalized_title": "plantar fasciitis treatment",
+      "singular_title": "plantar fasciitis treatment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/targeted-dna-rna-sequencing-market",
+      "title": "targeted dna rna sequencing market",
+      "normalized_title": "targeted dna rna sequencing",
+      "singular_title": "targeted dna rna sequencing"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/neurology-ultrasonic-aspirators-market",
@@ -168548,6 +169154,12 @@
       "singular_title": "china first aid"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/corporate-event-market",
+      "title": "corporate event market",
+      "normalized_title": "corporate event",
+      "singular_title": "corporate event"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/vacation-rental-market",
       "title": "vacation rental market",
       "normalized_title": "vacation rental",
@@ -171120,6 +171732,42 @@
       "title": "tourist disaster response assistance",
       "normalized_title": "tourist disaster response assistance",
       "singular_title": "tourist disaster response assistance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/doctor-blade-market",
+      "title": "doctor blade market",
+      "normalized_title": "doctor blade",
+      "singular_title": "doctor blade"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/blood-glucose-test-strip-packaging-market",
+      "title": "blood glucose test strip packaging market",
+      "normalized_title": "blood glucose test strip packaging",
+      "singular_title": "blood glucose test strip packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/blockchain-enabled-packaging-market",
+      "title": "blockchain enabled packaging market",
+      "normalized_title": "blockchain enabled packaging",
+      "singular_title": "blockchain enabled packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/baling-wire-market",
+      "title": "baling wire market",
+      "normalized_title": "baling wire",
+      "singular_title": "baling wire"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/anti-theft-e-commerce-packaging-market",
+      "title": "anti theft e commerce packaging market",
+      "normalized_title": "anti theft e commerce packaging",
+      "singular_title": "anti theft e commerce packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cosmetic-packaging-machinery-market",
+      "title": "cosmetic packaging machinery market",
+      "normalized_title": "cosmetic packaging machinery",
+      "singular_title": "cosmetic packaging machinery"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/green-packaging-market",
@@ -198146,6 +198794,18 @@
       "singular_title": "flexible bottle"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/reusable-bioreactors-market",
+      "title": "reusable bioreactors market",
+      "normalized_title": "reusable bioreactors",
+      "singular_title": "reusable bioreactor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/veterinary-reference-laboratory-market",
+      "title": "veterinary reference laboratory market",
+      "normalized_title": "veterinary reference laboratory",
+      "singular_title": "veterinary reference laboratory"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/pharmaceutical-stability-and-storage-services-market",
       "title": "pharmaceutical stability and storage services market",
       "normalized_title": "pharmaceutical stability storage services",
@@ -202794,6 +203454,30 @@
       "title": "laboratory ovens market",
       "normalized_title": "laboratory ovens",
       "singular_title": "laboratory oven"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/precision-fermentation-bioreactors-market",
+      "title": "precision fermentation bioreactors market",
+      "normalized_title": "precision fermentation bioreactors",
+      "singular_title": "precision fermentation bioreactor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/center-pivot-irrigation-systems-market",
+      "title": "center pivot irrigation systems market",
+      "normalized_title": "center pivot irrigation systems",
+      "singular_title": "center pivot irrigation system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/commercial-kitchen-appliances-market",
+      "title": "commercial kitchen appliances market",
+      "normalized_title": "commercial kitchen appliances",
+      "singular_title": "commercial kitchen appliance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/commercial-food-dehydrators-market",
+      "title": "commercial food dehydrators market",
+      "normalized_title": "commercial food dehydrators",
+      "singular_title": "commercial food dehydrator"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/food-waste-smart-scales-market",
