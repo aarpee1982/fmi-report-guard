@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-18T08:15:24.812791+00:00",
+  "refreshed_at": "2026-12-19T07:54:44.081547+00:00",
   "titles": [
     {
       "url": "https://www.futuremarketinsights.com/reports/carbon-black-market",
@@ -27446,6 +27446,18 @@
       "singular_title": "middle east 3d printing material"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/data-center-market",
+      "title": "data center market",
+      "normalized_title": "data center",
+      "singular_title": "data center"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ai-platform-market",
+      "title": "ai platform market",
+      "normalized_title": "ai platform",
+      "singular_title": "ai platform"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/residential-real-estate-market",
       "title": "residential real estate market",
       "normalized_title": "residential real estate",
@@ -29966,12 +29978,6 @@
       "singular_title": "fitness app"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/data-center-market",
-      "title": "data center market",
-      "normalized_title": "data center",
-      "singular_title": "data center"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/wearable-fitness-trackers-market",
       "title": "wearable fitness trackers market",
       "normalized_title": "wearable fitness trackers",
@@ -32196,12 +32202,6 @@
       "title": "boiler control market",
       "normalized_title": "boiler control",
       "singular_title": "boiler control"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/ai-platform-market",
-      "title": "ai platform market",
-      "normalized_title": "ai platform",
-      "singular_title": "ai platform"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/access-control-market",
@@ -73712,6 +73712,24 @@
       "singular_title": "level measuring instrument"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/plug-in-hybrid-electric-vehicles-phev-market",
+      "title": "plug in hybrid electric vehicles phev market",
+      "normalized_title": "plug hybrid electric vehicles phev",
+      "singular_title": "plug hybrid electric vehicle phev"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/autonomous-vehicles-market",
+      "title": "autonomous vehicles market",
+      "normalized_title": "autonomous vehicles",
+      "singular_title": "autonomous vehicle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/automotive-brake-system-and-components-market",
+      "title": "automotive brake system and components market",
+      "normalized_title": "automotive brake system components",
+      "singular_title": "automotive brake system component"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/boat-docks-and-lifts-market",
       "title": "boat docks and lifts market",
       "normalized_title": "boat docks lifts",
@@ -76268,12 +76286,6 @@
       "singular_title": "automotive tire"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/autonomous-vehicles-market",
-      "title": "autonomous vehicles market",
-      "normalized_title": "autonomous vehicles",
-      "singular_title": "autonomous vehicle"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/global-hybrid-vehicles-market",
       "title": "global hybrid vehicles market",
       "normalized_title": "hybrid vehicles",
@@ -76296,12 +76308,6 @@
       "title": "electric bike market",
       "normalized_title": "electric bike",
       "singular_title": "electric bike"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/automotive-brake-system-and-components-market",
-      "title": "automotive brake system and components market",
-      "normalized_title": "automotive brake system components",
-      "singular_title": "automotive brake system component"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/automotive-interior-leather-market",
@@ -76548,12 +76554,6 @@
       "title": "automotive composites market",
       "normalized_title": "automotive composites",
       "singular_title": "automotive composite"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/plug-in-hybrid-electric-vehicles-phev-market",
-      "title": "plug in hybrid electric vehicles phev market",
-      "normalized_title": "plug hybrid electric vehicles phev",
-      "singular_title": "plug hybrid electric vehicle phev"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/ev-power-module-market",
@@ -89744,6 +89744,12 @@
       "singular_title": "automotive bearing"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/beauty-and-wellness-market",
+      "title": "beauty and wellness market",
+      "normalized_title": "beauty wellness",
+      "singular_title": "beauty wellness"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/camisole-market",
       "title": "camisole market",
       "normalized_title": "camisole",
@@ -93036,12 +93042,6 @@
       "title": "active wear market",
       "normalized_title": "active wear",
       "singular_title": "active wear"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/beauty-and-wellness-market",
-      "title": "beauty and wellness market",
-      "normalized_title": "beauty wellness",
-      "singular_title": "beauty wellness"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/educational-toy-market",
@@ -106470,6 +106470,264 @@
       "title": "india pou water purifier market",
       "normalized_title": "india pou water purifier",
       "singular_title": "india pou water purifier"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fish-muscle-protein-market",
+      "title": "fish muscle protein market",
+      "normalized_title": "fish muscle protein",
+      "singular_title": "fish muscle protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fermented-cucumber-market",
+      "title": "fermented cucumber market",
+      "normalized_title": "fermented cucumber",
+      "singular_title": "fermented cucumber"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/eggfree-dressing-market",
+      "title": "eggfree dressing market",
+      "normalized_title": "eggfree dressing",
+      "singular_title": "eggfree dressing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flaxbased-protein-market",
+      "title": "flaxbased protein market",
+      "normalized_title": "flaxbased protein",
+      "singular_title": "flaxbased protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/floral-flavors-market",
+      "title": "floral flavors market",
+      "normalized_title": "floral flavors",
+      "singular_title": "floral flavor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flax-seed-meal-market",
+      "title": "flax seed meal market",
+      "normalized_title": "flax seed meal",
+      "singular_title": "flax seed meal"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dinner-ready-to-eat-rte-food-market",
+      "title": "dinner ready to eat rte food market",
+      "normalized_title": "dinner ready eat rte food",
+      "singular_title": "dinner ready eat rte food"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dairy-snacks-market",
+      "title": "dairy snacks market",
+      "normalized_title": "dairy snacks",
+      "singular_title": "dairy snack"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/intensive-sweeteners-market",
+      "title": "intensive sweeteners market",
+      "normalized_title": "intensive sweeteners",
+      "singular_title": "intensive sweetener"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hexane-free-proteins-market",
+      "title": "hexane free proteins market",
+      "normalized_title": "hexane free proteins",
+      "singular_title": "hexane free protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/green-coffee-bean-extract-market",
+      "title": "green coffee bean extract market",
+      "normalized_title": "green coffee bean extract",
+      "singular_title": "green coffee bean extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corn-fiber-market",
+      "title": "corn fiber market",
+      "normalized_title": "corn fiber",
+      "singular_title": "corn fiber"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-and-beverage-disinfection-market",
+      "title": "food and beverage disinfection market",
+      "normalized_title": "food beverage disinfection",
+      "singular_title": "food beverage disinfection"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/coconut-wraps-market",
+      "title": "coconut wraps market",
+      "normalized_title": "coconut wraps",
+      "singular_title": "coconut wrap"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-and-beverage-air-filtration-market",
+      "title": "food and beverage air filtration market",
+      "normalized_title": "food beverage air filtration",
+      "singular_title": "food beverage air filtration"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cod-fish-market",
+      "title": "cod fish market",
+      "normalized_title": "cod fish",
+      "singular_title": "cod fish"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/canned-tuna-ingredients-market",
+      "title": "canned tuna ingredients market",
+      "normalized_title": "canned tuna ingredients",
+      "singular_title": "canned tuna ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/butter-powder-market",
+      "title": "butter powder market",
+      "normalized_title": "butter powder",
+      "singular_title": "butter powder"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bulk-food-ingredients-market",
+      "title": "bulk food ingredients market",
+      "normalized_title": "bulk food ingredients",
+      "singular_title": "bulk food ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bread-preservatives-market",
+      "title": "bread preservatives market",
+      "normalized_title": "bread preservatives",
+      "singular_title": "bread preservative"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corn-protein-market",
+      "title": "corn protein market",
+      "normalized_title": "corn protein",
+      "singular_title": "corn protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-ultrasound-market",
+      "title": "food ultrasound market",
+      "normalized_title": "food ultrasound",
+      "singular_title": "food ultrasound"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/biscuit-mixes-market",
+      "title": "biscuit mixes market",
+      "normalized_title": "biscuit mixes",
+      "singular_title": "biscuit mix"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-grade-silica-market",
+      "title": "food grade silica market",
+      "normalized_title": "food grade silica",
+      "singular_title": "food grade silica"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/blackstrap-molasses-market",
+      "title": "blackstrap molasses market",
+      "normalized_title": "blackstrap molasses",
+      "singular_title": "blackstrap molass"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-grade-calcium-hydroxide-market",
+      "title": "food grade calcium hydroxide market",
+      "normalized_title": "food grade calcium hydroxide",
+      "singular_title": "food grade calcium hydroxide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-grade-alginate-market",
+      "title": "food grade alginate market",
+      "normalized_title": "food grade alginate",
+      "singular_title": "food grade alginate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bioactive-ingredient-market",
+      "title": "bioactive ingredient market",
+      "normalized_title": "bioactive ingredient",
+      "singular_title": "bioactive ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bio-active-peptide-market",
+      "title": "bio active peptide market",
+      "normalized_title": "bio active peptide",
+      "singular_title": "bio active peptide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-grade-activated-carbon-market",
+      "title": "food grade activated carbon market",
+      "normalized_title": "food grade activated carbon",
+      "singular_title": "food grade activated carbon"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bio-marine-ingredients-market",
+      "title": "bio marine ingredients market",
+      "normalized_title": "bio marine ingredients",
+      "singular_title": "bio marine ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/beef-flavors-market",
+      "title": "beef flavors market",
+      "normalized_title": "beef flavors",
+      "singular_title": "beef flavor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/annatto-food-colors-market",
+      "title": "annatto food colors market",
+      "normalized_title": "annatto food colors",
+      "singular_title": "annatto food color"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flax-protein-market",
+      "title": "flax protein market",
+      "normalized_title": "flax protein",
+      "singular_title": "flax protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flavor-drops-market",
+      "title": "flavor drops market",
+      "normalized_title": "flavor drops",
+      "singular_title": "flavor drop"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/banana-milk-market",
+      "title": "banana milk market",
+      "normalized_title": "banana milk",
+      "singular_title": "banana milk"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fishless-fillets-market",
+      "title": "fishless fillets market",
+      "normalized_title": "fishless fillets",
+      "singular_title": "fishless fillet"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/anise-extract-market",
+      "title": "anise extract market",
+      "normalized_title": "anise extract",
+      "singular_title": "anise extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bacterial-amylase-market",
+      "title": "bacterial amylase market",
+      "normalized_title": "bacterial amylase",
+      "singular_title": "bacterial amylase"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gluten-free-prepared-food-market",
+      "title": "gluten free prepared food market",
+      "normalized_title": "gluten free prepared food",
+      "singular_title": "gluten free prepared food"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/titanium-di-oxide-for-food-application-market",
+      "title": "titanium di oxide for food application market",
+      "normalized_title": "titanium di oxide food application",
+      "singular_title": "titanium di oxide food application"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dipotassium-phosphate-for-food-market",
+      "title": "dipotassium phosphate for food market",
+      "normalized_title": "dipotassium phosphate food",
+      "singular_title": "dipotassium phosphate food"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flour-substitutes-market",
+      "title": "flour substitutes market",
+      "normalized_title": "flour substitutes",
+      "singular_title": "flour substitute"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/halal-cheese-market",
@@ -133670,124 +133928,16 @@
       "singular_title": "kelp protein"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/biscuit-mixes-market",
-      "title": "biscuit mixes market",
-      "normalized_title": "biscuit mixes",
-      "singular_title": "biscuit mix"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/blackstrap-molasses-market",
-      "title": "blackstrap molasses market",
-      "normalized_title": "blackstrap molasses",
-      "singular_title": "blackstrap molass"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-ultrasound-market",
-      "title": "food ultrasound market",
-      "normalized_title": "food ultrasound",
-      "singular_title": "food ultrasound"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-grade-silica-market",
-      "title": "food grade silica market",
-      "normalized_title": "food grade silica",
-      "singular_title": "food grade silica"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bio-active-peptide-market",
-      "title": "bio active peptide market",
-      "normalized_title": "bio active peptide",
-      "singular_title": "bio active peptide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bio-marine-ingredients-market",
-      "title": "bio marine ingredients market",
-      "normalized_title": "bio marine ingredients",
-      "singular_title": "bio marine ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/canned-tuna-ingredients-market",
-      "title": "canned tuna ingredients market",
-      "normalized_title": "canned tuna ingredients",
-      "singular_title": "canned tuna ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cod-fish-market",
-      "title": "cod fish market",
-      "normalized_title": "cod fish",
-      "singular_title": "cod fish"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/collagen-derivatives-market",
       "title": "collagen derivatives market",
       "normalized_title": "collagen derivatives",
       "singular_title": "collagen derivative"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/fish-muscle-protein-market",
-      "title": "fish muscle protein market",
-      "normalized_title": "fish muscle protein",
-      "singular_title": "fish muscle protein"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/liquid-amino-ingredients-market",
       "title": "liquid amino ingredients market",
       "normalized_title": "liquid amino ingredients",
       "singular_title": "liquid amino ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-grade-activated-carbon-market",
-      "title": "food grade activated carbon market",
-      "normalized_title": "food grade activated carbon",
-      "singular_title": "food grade activated carbon"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-and-beverage-disinfection-market",
-      "title": "food and beverage disinfection market",
-      "normalized_title": "food beverage disinfection",
-      "singular_title": "food beverage disinfection"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-grade-calcium-hydroxide-market",
-      "title": "food grade calcium hydroxide market",
-      "normalized_title": "food grade calcium hydroxide",
-      "singular_title": "food grade calcium hydroxide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flaxbased-protein-market",
-      "title": "flaxbased protein market",
-      "normalized_title": "flaxbased protein",
-      "singular_title": "flaxbased protein"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-grade-alginate-market",
-      "title": "food grade alginate market",
-      "normalized_title": "food grade alginate",
-      "singular_title": "food grade alginate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flax-protein-market",
-      "title": "flax protein market",
-      "normalized_title": "flax protein",
-      "singular_title": "flax protein"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fermented-cucumber-market",
-      "title": "fermented cucumber market",
-      "normalized_title": "fermented cucumber",
-      "singular_title": "fermented cucumber"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fishless-fillets-market",
-      "title": "fishless fillets market",
-      "normalized_title": "fishless fillets",
-      "singular_title": "fishless fillet"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flavor-drops-market",
-      "title": "flavor drops market",
-      "normalized_title": "flavor drops",
-      "singular_title": "flavor drop"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/asean-plant-based-preservatives-market",
@@ -133902,54 +134052,6 @@
       "title": "potato flakes market share analysis",
       "normalized_title": "potato flakes share",
       "singular_title": "potato flake share"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/eggfree-dressing-market",
-      "title": "eggfree dressing market",
-      "normalized_title": "eggfree dressing",
-      "singular_title": "eggfree dressing"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/dinner-ready-to-eat-rte-food-market",
-      "title": "dinner ready to eat rte food market",
-      "normalized_title": "dinner ready eat rte food",
-      "singular_title": "dinner ready eat rte food"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/green-coffee-bean-extract-market",
-      "title": "green coffee bean extract market",
-      "normalized_title": "green coffee bean extract",
-      "singular_title": "green coffee bean extract"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flax-seed-meal-market",
-      "title": "flax seed meal market",
-      "normalized_title": "flax seed meal",
-      "singular_title": "flax seed meal"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/floral-flavors-market",
-      "title": "floral flavors market",
-      "normalized_title": "floral flavors",
-      "singular_title": "floral flavor"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hexane-free-proteins-market",
-      "title": "hexane free proteins market",
-      "normalized_title": "hexane free proteins",
-      "singular_title": "hexane free protein"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-and-beverage-air-filtration-market",
-      "title": "food and beverage air filtration market",
-      "normalized_title": "food beverage air filtration",
-      "singular_title": "food beverage air filtration"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/dairy-snacks-market",
-      "title": "dairy snacks market",
-      "normalized_title": "dairy snacks",
-      "singular_title": "dairy snack"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/united-kingdom-oral-clinical-nutrition-supplement-market",
@@ -134072,18 +134174,6 @@
       "singular_title": "australia vitamin premix"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/corn-protein-market",
-      "title": "corn protein market",
-      "normalized_title": "corn protein",
-      "singular_title": "corn protein"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/corn-fiber-market",
-      "title": "corn fiber market",
-      "normalized_title": "corn fiber",
-      "singular_title": "corn fiber"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/asean-cbd-gummies-market",
       "title": "asean cbd gummies market",
       "normalized_title": "asean cbd gummies",
@@ -134202,12 +134292,6 @@
       "title": "australia fructo oligosaccharides market",
       "normalized_title": "australia fructo oligosaccharides",
       "singular_title": "australia fructo oligosaccharide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/coconut-wraps-market",
-      "title": "coconut wraps market",
-      "normalized_title": "coconut wraps",
-      "singular_title": "coconut wrap"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/cultured-wheat-market-share-analysis",
@@ -134330,12 +134414,6 @@
       "singular_title": "united state oral clinical nutrition supplement"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/butter-powder-market",
-      "title": "butter powder market",
-      "normalized_title": "butter powder",
-      "singular_title": "butter powder"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/bakery-mixes-market-share-analysis",
       "title": "bakery mixes market share analysis",
       "normalized_title": "bakery mixes share",
@@ -134360,46 +134438,10 @@
       "singular_title": "fruit snack share"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/bulk-food-ingredients-market",
-      "title": "bulk food ingredients market",
-      "normalized_title": "bulk food ingredients",
-      "singular_title": "bulk food ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bread-preservatives-market",
-      "title": "bread preservatives market",
-      "normalized_title": "bread preservatives",
-      "singular_title": "bread preservative"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/breakfast-takeout-market",
       "title": "breakfast takeout market",
       "normalized_title": "breakfast takeout",
       "singular_title": "breakfast takeout"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bacterial-amylase-market",
-      "title": "bacterial amylase market",
-      "normalized_title": "bacterial amylase",
-      "singular_title": "bacterial amylase"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bioactive-ingredient-market",
-      "title": "bioactive ingredient market",
-      "normalized_title": "bioactive ingredient",
-      "singular_title": "bioactive ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/beef-flavors-market",
-      "title": "beef flavors market",
-      "normalized_title": "beef flavors",
-      "singular_title": "beef flavor"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/banana-milk-market",
-      "title": "banana milk market",
-      "normalized_title": "banana milk",
-      "singular_title": "banana milk"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/celtic-salt-market-share-analysis",
@@ -134684,28 +134726,10 @@
       "singular_title": "europe mezcal"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/annatto-food-colors-market",
-      "title": "annatto food colors market",
-      "normalized_title": "annatto food colors",
-      "singular_title": "annatto food color"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/anise-extract-market",
-      "title": "anise extract market",
-      "normalized_title": "anise extract",
-      "singular_title": "anise extract"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/sodium-saccharin-market",
       "title": "sodium saccharin market",
       "normalized_title": "sodium saccharin",
       "singular_title": "sodium saccharin"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/intensive-sweeteners-market",
-      "title": "intensive sweeteners market",
-      "normalized_title": "intensive sweeteners",
-      "singular_title": "intensive sweetener"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/animal-feed-alternative-protein-market-share-analysis",
@@ -134720,28 +134744,10 @@
       "singular_title": "aqua feed additive share"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/dipotassium-phosphate-for-food-market",
-      "title": "dipotassium phosphate for food market",
-      "normalized_title": "dipotassium phosphate food",
-      "singular_title": "dipotassium phosphate food"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/gluten-free-prepared-food-market",
-      "title": "gluten free prepared food market",
-      "normalized_title": "gluten free prepared food",
-      "singular_title": "gluten free prepared food"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/dry-blended-products-market",
       "title": "dry blended products market",
       "normalized_title": "dry blended products",
       "singular_title": "dry blended product"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flour-substitutes-market",
-      "title": "flour substitutes market",
-      "normalized_title": "flour substitutes",
-      "singular_title": "flour substitute"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/cooking-coconut-milk-market-share-analysis",
@@ -134820,12 +134826,6 @@
       "title": "dehydrated meat products market share analysis",
       "normalized_title": "dehydrated meat products share",
       "singular_title": "dehydrated meat product share"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/titanium-di-oxide-for-food-application-market",
-      "title": "titanium di oxide for food application market",
-      "normalized_title": "titanium di oxide food application",
-      "singular_title": "titanium di oxide food application"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/asia-pacific-brilliant-blue-fcf-colors-market",
@@ -139592,6 +139592,12 @@
       "singular_title": "soil testing inspection certification"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/carbon-capture-and-storage-market",
+      "title": "carbon capture and storage market",
+      "normalized_title": "carbon capture storage",
+      "singular_title": "carbon capture storage"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/sustainable-aviation-fuel-market",
       "title": "sustainable aviation fuel market",
       "normalized_title": "sustainable aviation fuel",
@@ -140700,12 +140706,6 @@
       "title": "medium voltage drives market",
       "normalized_title": "medium voltage drives",
       "singular_title": "medium voltage drive"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/carbon-capture-and-storage-market",
-      "title": "carbon capture and storage market",
-      "normalized_title": "carbon capture storage",
-      "singular_title": "carbon capture storage"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/marine-shaft-grounding-systems-market",
@@ -145256,6 +145256,12 @@
       "singular_title": "asia pacific upstream oil gas service"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/biosimilars-and-follow-on-biologics-market",
+      "title": "biosimilars and follow on biologics market",
+      "normalized_title": "biosimilars follow on biologics",
+      "singular_title": "biosimilar follow on biologic"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/wheelchair-threshold-ramps-market",
       "title": "wheelchair threshold ramps market",
       "normalized_title": "wheelchair threshold ramps",
@@ -149586,12 +149592,6 @@
       "title": "dissolving microneedles market",
       "normalized_title": "dissolving microneedles",
       "singular_title": "dissolving microneedle"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/biosimilars-and-follow-on-biologics-market",
-      "title": "biosimilars and follow on biologics market",
-      "normalized_title": "biosimilars follow on biologics",
-      "singular_title": "biosimilar follow on biologic"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/disposable-endoscopes-market",
@@ -176894,6 +176894,12 @@
       "singular_title": "china first aid"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/tourism-market",
+      "title": "tourism market",
+      "normalized_title": "tourism",
+      "singular_title": "tourism"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/river-cruises-industry-overview",
       "title": "river cruises industry overview",
       "normalized_title": "river cruises overview",
@@ -177510,12 +177516,6 @@
       "title": "educational tourism market",
       "normalized_title": "educational tourism",
       "singular_title": "educational tourism"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/tourism-market",
-      "title": "tourism market",
-      "normalized_title": "tourism",
-      "singular_title": "tourism"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/hotel-room-service-delivery-robots-market",
@@ -179628,6 +179628,306 @@
       "title": "tourist disaster response assistance",
       "normalized_title": "tourist disaster response assistance",
       "singular_title": "tourist disaster response assistance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/reusable-egg-containers-market",
+      "title": "reusable egg containers market",
+      "normalized_title": "reusable egg containers",
+      "singular_title": "reusable egg container"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pouch-equipment-market",
+      "title": "pouch equipment market",
+      "normalized_title": "pouch equipment",
+      "singular_title": "pouch equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/expanded-polystyrene-for-packaging-market",
+      "title": "expanded polystyrene for packaging market",
+      "normalized_title": "expanded polystyrene packaging",
+      "singular_title": "expanded polystyrene packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/facial-pumps-market",
+      "title": "facial pumps market",
+      "normalized_title": "facial pumps",
+      "singular_title": "facial pump"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pharmaceutical-printed-cartons-market",
+      "title": "pharmaceutical printed cartons market",
+      "normalized_title": "pharmaceutical printed cartons",
+      "singular_title": "pharmaceutical printed carton"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/paper-loading-machine-market",
+      "title": "paper loading machine market",
+      "normalized_title": "paper loading machine",
+      "singular_title": "paper loading machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/packaging-tensioner-market",
+      "title": "packaging tensioner market",
+      "normalized_title": "packaging tensioner",
+      "singular_title": "packaging tensioner"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/packaging-additives-market",
+      "title": "packaging additives market",
+      "normalized_title": "packaging additives",
+      "singular_title": "packaging additive"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/flexible-thin-film-market",
+      "title": "flexible thin film market",
+      "normalized_title": "flexible thin film",
+      "singular_title": "flexible thin film"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/non-cushioned-mailer-market",
+      "title": "non cushioned mailer market",
+      "normalized_title": "non cushioned mailer",
+      "singular_title": "non cushioned mailer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/non-adhesive-tags-market",
+      "title": "non adhesive tags market",
+      "normalized_title": "non adhesive tags",
+      "singular_title": "non adhesive tag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/mist-sprayer-pumps-market",
+      "title": "mist sprayer pumps market",
+      "normalized_title": "mist sprayer pumps",
+      "singular_title": "mist sprayer pump"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/foam-boards-market",
+      "title": "foam boards market",
+      "normalized_title": "foam boards",
+      "singular_title": "foam board"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/metal-banding-machine-market",
+      "title": "metal banding machine market",
+      "normalized_title": "metal banding machine",
+      "singular_title": "metal banding machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/eccentric-tip-syringe-market",
+      "title": "eccentric tip syringe market",
+      "normalized_title": "eccentric tip syringe",
+      "singular_title": "eccentric tip syringe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/medication-pouch-inspection-systems-market",
+      "title": "medication pouch inspection systems market",
+      "normalized_title": "medication pouch inspection systems",
+      "singular_title": "medication pouch inspection system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/mastic-tapes-market",
+      "title": "mastic tapes market",
+      "normalized_title": "mastic tapes",
+      "singular_title": "mastic tape"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dual-ovenable-lidding-films-market",
+      "title": "dual ovenable lidding films market",
+      "normalized_title": "dual ovenable lidding films",
+      "singular_title": "dual ovenable lidding film"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/magnetic-closure-boxes-market",
+      "title": "magnetic closure boxes market",
+      "normalized_title": "magnetic closure boxes",
+      "singular_title": "magnetic closure box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/kraft-packaging-market",
+      "title": "kraft packaging market",
+      "normalized_title": "kraft packaging",
+      "singular_title": "kraft packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nitrogen-flushing-machine-market",
+      "title": "nitrogen flushing machine market",
+      "normalized_title": "nitrogen flushing machine",
+      "singular_title": "nitrogen flushing machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cutterbox-films-market",
+      "title": "cutterbox films market",
+      "normalized_title": "cutterbox films",
+      "singular_title": "cutterbox film"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/kraft-paper-pouch-market",
+      "title": "kraft paper pouch market",
+      "normalized_title": "kraft paper pouch",
+      "singular_title": "kraft paper pouch"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/custom-boxes-market",
+      "title": "custom boxes market",
+      "normalized_title": "custom boxes",
+      "singular_title": "custom box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hydrophobic-paper-market",
+      "title": "hydrophobic paper market",
+      "normalized_title": "hydrophobic paper",
+      "singular_title": "hydrophobic paper"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/insulated-shipping-boxes-market",
+      "title": "insulated shipping boxes market",
+      "normalized_title": "insulated shipping boxes",
+      "singular_title": "insulated shipping box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/insulated-cup-sleeves-market",
+      "title": "insulated cup sleeves market",
+      "normalized_title": "insulated cup sleeves",
+      "singular_title": "insulated cup sleeve"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cushioned-mailer-market",
+      "title": "cushioned mailer market",
+      "normalized_title": "cushioned mailer",
+      "singular_title": "cushioned mailer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-paper-tags-market",
+      "title": "heavy duty paper tags market",
+      "normalized_title": "heavy duty paper tags",
+      "singular_title": "heavy duty paper tag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/global-hdpe-containers-market",
+      "title": "global hdpe containers market",
+      "normalized_title": "hdpe containers",
+      "singular_title": "hdpe container"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/container-stacking-machine-market",
+      "title": "container stacking machine market",
+      "normalized_title": "container stacking machine",
+      "singular_title": "container stacking machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-band-sealer-machine-market",
+      "title": "heavy duty band sealer machine market",
+      "normalized_title": "heavy duty band sealer machine",
+      "singular_title": "heavy duty band sealer machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hazardous-goods-packaging-market",
+      "title": "hazardous goods packaging market",
+      "normalized_title": "hazardous goods packaging",
+      "singular_title": "hazardous good packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/perfume-filling-machine-market",
+      "title": "perfume filling machine market",
+      "normalized_title": "perfume filling machine",
+      "singular_title": "perfume filling machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/composite-ibcs-market",
+      "title": "composite ibcs market",
+      "normalized_title": "composite ibcs",
+      "singular_title": "composite ibc"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/graduated-sample-bottle-market",
+      "title": "graduated sample bottle market",
+      "normalized_title": "graduated sample bottle",
+      "singular_title": "graduated sample bottle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pan-liner-market",
+      "title": "pan liner market",
+      "normalized_title": "pan liner",
+      "singular_title": "pan liner"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/glass-spice-jars-market",
+      "title": "glass spice jars market",
+      "normalized_title": "glass spice jars",
+      "singular_title": "glass spice jar"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dual-chamber-pumps-market",
+      "title": "dual chamber pumps market",
+      "normalized_title": "dual chamber pumps",
+      "singular_title": "dual chamber pump"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/glass-growlers-market",
+      "title": "glass growlers market",
+      "normalized_title": "glass growlers",
+      "singular_title": "glass growler"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fresh-produce-trays-market",
+      "title": "fresh produce trays market",
+      "normalized_title": "fresh produce trays",
+      "singular_title": "fresh produce tray"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/box-sealing-machines-market",
+      "title": "box sealing machines market",
+      "normalized_title": "box sealing machines",
+      "singular_title": "box sealing machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bioplastic-packaging-bag-market",
+      "title": "bioplastic packaging bag market",
+      "normalized_title": "bioplastic packaging bag",
+      "singular_title": "bioplastic packaging bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/biopharmaceuticals-packaging-market",
+      "title": "biopharmaceuticals packaging market",
+      "normalized_title": "biopharmaceuticals packaging",
+      "singular_title": "biopharmaceutical packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-clamshells-market",
+      "title": "food clamshells market",
+      "normalized_title": "food clamshells",
+      "singular_title": "food clamshell"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/barrel-liner-market",
+      "title": "barrel liner market",
+      "normalized_title": "barrel liner",
+      "singular_title": "barrel liner"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/autoclaving-trays-market",
+      "title": "autoclaving trays market",
+      "normalized_title": "autoclaving trays",
+      "singular_title": "autoclaving tray"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-storage-bags-market",
+      "title": "food storage bags market",
+      "normalized_title": "food storage bags",
+      "singular_title": "food storage bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/foldable-mailer-box-market",
+      "title": "foldable mailer box market",
+      "normalized_title": "foldable mailer box",
+      "singular_title": "foldable mailer box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/green-packaging-film-market",
+      "title": "green packaging film market",
+      "normalized_title": "green packaging film",
+      "singular_title": "green packaging film"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/flax-fiber-bottle-market",
@@ -196850,12 +197150,6 @@
       "singular_title": "polypropylene packaging film"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/dual-ovenable-lidding-films-market",
-      "title": "dual ovenable lidding films market",
-      "normalized_title": "dual ovenable lidding films",
-      "singular_title": "dual ovenable lidding film"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/gable-top-cap-and-closures-market",
       "title": "gable top cap and closures market",
       "normalized_title": "gable top cap closures",
@@ -196872,18 +197166,6 @@
       "title": "filament tapes market",
       "normalized_title": "filament tapes",
       "singular_title": "filament tape"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/container-stacking-machine-market",
-      "title": "container stacking machine market",
-      "normalized_title": "container stacking machine",
-      "singular_title": "container stacking machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/composite-ibcs-market",
-      "title": "composite ibcs market",
-      "normalized_title": "composite ibcs",
-      "singular_title": "composite ibc"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/foam-packaging-inserts-market",
@@ -197090,82 +197372,10 @@
       "singular_title": "tape banding machine"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/non-adhesive-tags-market",
-      "title": "non adhesive tags market",
-      "normalized_title": "non adhesive tags",
-      "singular_title": "non adhesive tag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/reusable-egg-containers-market",
-      "title": "reusable egg containers market",
-      "normalized_title": "reusable egg containers",
-      "singular_title": "reusable egg container"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pharmaceutical-printed-cartons-market",
-      "title": "pharmaceutical printed cartons market",
-      "normalized_title": "pharmaceutical printed cartons",
-      "singular_title": "pharmaceutical printed carton"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pouch-equipment-market",
-      "title": "pouch equipment market",
-      "normalized_title": "pouch equipment",
-      "singular_title": "pouch equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/nitrogen-flushing-machine-market",
-      "title": "nitrogen flushing machine market",
-      "normalized_title": "nitrogen flushing machine",
-      "singular_title": "nitrogen flushing machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/perfume-filling-machine-market",
-      "title": "perfume filling machine market",
-      "normalized_title": "perfume filling machine",
-      "singular_title": "perfume filling machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pan-liner-market",
-      "title": "pan liner market",
-      "normalized_title": "pan liner",
-      "singular_title": "pan liner"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/dual-chamber-pumps-market",
-      "title": "dual chamber pumps market",
-      "normalized_title": "dual chamber pumps",
-      "singular_title": "dual chamber pump"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/mist-sprayer-pumps-market",
-      "title": "mist sprayer pumps market",
-      "normalized_title": "mist sprayer pumps",
-      "singular_title": "mist sprayer pump"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/pet-blow-moulder-market",
       "title": "pet blow moulder market",
       "normalized_title": "pet blow moulder",
       "singular_title": "pet blow moulder"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/magnetic-closure-boxes-market",
-      "title": "magnetic closure boxes market",
-      "normalized_title": "magnetic closure boxes",
-      "singular_title": "magnetic closure box"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/packaging-tensioner-market",
-      "title": "packaging tensioner market",
-      "normalized_title": "packaging tensioner",
-      "singular_title": "packaging tensioner"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/mastic-tapes-market",
-      "title": "mastic tapes market",
-      "normalized_title": "mastic tapes",
-      "singular_title": "mastic tape"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/gym-bags-market",
@@ -197174,82 +197384,10 @@
       "singular_title": "gym bag"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/global-hdpe-containers-market",
-      "title": "global hdpe containers market",
-      "normalized_title": "hdpe containers",
-      "singular_title": "hdpe container"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/glass-growlers-market",
-      "title": "glass growlers market",
-      "normalized_title": "glass growlers",
-      "singular_title": "glass growler"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-paper-tags-market",
-      "title": "heavy duty paper tags market",
-      "normalized_title": "heavy duty paper tags",
-      "singular_title": "heavy duty paper tag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/kraft-paper-pouch-market",
-      "title": "kraft paper pouch market",
-      "normalized_title": "kraft paper pouch",
-      "singular_title": "kraft paper pouch"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/metal-banding-machine-market",
-      "title": "metal banding machine market",
-      "normalized_title": "metal banding machine",
-      "singular_title": "metal banding machine"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/inclusion-bags-market",
       "title": "inclusion bags market",
       "normalized_title": "inclusion bags",
       "singular_title": "inclusion bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/insulated-shipping-boxes-market",
-      "title": "insulated shipping boxes market",
-      "normalized_title": "insulated shipping boxes",
-      "singular_title": "insulated shipping box"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/flexible-thin-film-market",
-      "title": "flexible thin film market",
-      "normalized_title": "flexible thin film",
-      "singular_title": "flexible thin film"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/kraft-packaging-market",
-      "title": "kraft packaging market",
-      "normalized_title": "kraft packaging",
-      "singular_title": "kraft packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/insulated-cup-sleeves-market",
-      "title": "insulated cup sleeves market",
-      "normalized_title": "insulated cup sleeves",
-      "singular_title": "insulated cup sleeve"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/medication-pouch-inspection-systems-market",
-      "title": "medication pouch inspection systems market",
-      "normalized_title": "medication pouch inspection systems",
-      "singular_title": "medication pouch inspection system"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fresh-produce-trays-market",
-      "title": "fresh produce trays market",
-      "normalized_title": "fresh produce trays",
-      "singular_title": "fresh produce tray"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hazardous-goods-packaging-market",
-      "title": "hazardous goods packaging market",
-      "normalized_title": "hazardous goods packaging",
-      "singular_title": "hazardous good packaging"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/heavy-duty-vacuum-bottle-market",
@@ -197258,64 +197396,10 @@
       "singular_title": "heavy duty vacuum bottle"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-band-sealer-machine-market",
-      "title": "heavy duty band sealer machine market",
-      "normalized_title": "heavy duty band sealer machine",
-      "singular_title": "heavy duty band sealer machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/packaging-additives-market",
-      "title": "packaging additives market",
-      "normalized_title": "packaging additives",
-      "singular_title": "packaging additive"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/glass-spice-jars-market",
-      "title": "glass spice jars market",
-      "normalized_title": "glass spice jars",
-      "singular_title": "glass spice jar"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/graduated-sample-bottle-market",
-      "title": "graduated sample bottle market",
-      "normalized_title": "graduated sample bottle",
-      "singular_title": "graduated sample bottle"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/hand-wrappers-market",
       "title": "hand wrappers market",
       "normalized_title": "hand wrappers",
       "singular_title": "hand wrapper"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-clamshells-market",
-      "title": "food clamshells market",
-      "normalized_title": "food clamshells",
-      "singular_title": "food clamshell"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/expanded-polystyrene-for-packaging-market",
-      "title": "expanded polystyrene for packaging market",
-      "normalized_title": "expanded polystyrene packaging",
-      "singular_title": "expanded polystyrene packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/facial-pumps-market",
-      "title": "facial pumps market",
-      "normalized_title": "facial pumps",
-      "singular_title": "facial pump"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/foam-boards-market",
-      "title": "foam boards market",
-      "normalized_title": "foam boards",
-      "singular_title": "foam board"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hydrophobic-paper-market",
-      "title": "hydrophobic paper market",
-      "normalized_title": "hydrophobic paper",
-      "singular_title": "hydrophobic paper"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/frosted-bottle-market",
@@ -197328,18 +197412,6 @@
       "title": "fishing bag market",
       "normalized_title": "fishing bag",
       "singular_title": "fishing bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/eccentric-tip-syringe-market",
-      "title": "eccentric tip syringe market",
-      "normalized_title": "eccentric tip syringe",
-      "singular_title": "eccentric tip syringe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cutterbox-films-market",
-      "title": "cutterbox films market",
-      "normalized_title": "cutterbox films",
-      "singular_title": "cutterbox film"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/spirits-miniatures-market",
@@ -197360,18 +197432,6 @@
       "singular_title": "tracing paper"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/cushioned-mailer-market",
-      "title": "cushioned mailer market",
-      "normalized_title": "cushioned mailer",
-      "singular_title": "cushioned mailer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/custom-boxes-market",
-      "title": "custom boxes market",
-      "normalized_title": "custom boxes",
-      "singular_title": "custom box"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/convertible-shipper-display-market",
       "title": "convertible shipper display market",
       "normalized_title": "convertible shipper display",
@@ -197388,18 +197448,6 @@
       "title": "water soluble pods packaging market",
       "normalized_title": "water soluble pods packaging",
       "singular_title": "water soluble pod packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/biopharmaceuticals-packaging-market",
-      "title": "biopharmaceuticals packaging market",
-      "normalized_title": "biopharmaceuticals packaging",
-      "singular_title": "biopharmaceutical packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/autoclaving-trays-market",
-      "title": "autoclaving trays market",
-      "normalized_title": "autoclaving trays",
-      "singular_title": "autoclaving tray"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/premade-pouch-packaging-industry-analysis-in-japan",
@@ -197544,66 +197592,6 @@
       "title": "alu alu cold blister films market share analysis",
       "normalized_title": "alu alu cold blister films share",
       "singular_title": "alu alu cold blister film share"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/paper-loading-machine-market",
-      "title": "paper loading machine market",
-      "normalized_title": "paper loading machine",
-      "singular_title": "paper loading machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/water-dissolvable-labels-market",
-      "title": "water dissolvable labels market",
-      "normalized_title": "water dissolvable labels",
-      "singular_title": "water dissolvable label"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/box-sealing-machines-market",
-      "title": "box sealing machines market",
-      "normalized_title": "box sealing machines",
-      "singular_title": "box sealing machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-corrugated-packaging-industry-analysis-in-korea",
-      "title": "heavy duty corrugated packaging industry analysis in korea",
-      "normalized_title": "heavy duty corrugated packaging korea",
-      "singular_title": "heavy duty corrugated packaging korea"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-corrugated-packaging-industry-analysis-in-western-europe",
-      "title": "heavy duty corrugated packaging industry analysis in western europe",
-      "normalized_title": "heavy duty corrugated packaging western europe",
-      "singular_title": "heavy duty corrugated packaging western europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/glass-prefilled-syringes-and-glass-vials-packaging-equipment-industry-analysis-in-europe",
-      "title": "glass prefilled syringes and glass vials packaging equipment industry analysis in europe",
-      "normalized_title": "glass prefilled syringes glass vials packaging equipment europe",
-      "singular_title": "glass prefilled syringe glass vial packaging equipment europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/premade-pouch-packaging-industry-analysis-in-western-europe",
-      "title": "premade pouch packaging industry analysis in western europe",
-      "normalized_title": "premade pouch packaging western europe",
-      "singular_title": "premade pouch packaging western europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/stretch-film-industry-analysis-in-korea",
-      "title": "stretch film industry analysis in korea",
-      "normalized_title": "stretch film korea",
-      "singular_title": "stretch film korea"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/stretch-film-industry-analysis-in-western-europe",
-      "title": "stretch film industry analysis in western europe",
-      "normalized_title": "stretch film western europe",
-      "singular_title": "stretch film western europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/demand-and-trend-analysis-of-disposable-cutlery-in-japan",
-      "title": "demand and trend analysis of disposable cutlery in japan",
-      "normalized_title": "demand trend disposable cutlery japan",
-      "singular_title": "demand trend disposable cutlery japan"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/snack-food-packaging-market-share-analysis",
@@ -197846,6 +197834,72 @@
       "singular_title": "bubble wrap packaging share"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/water-dissolvable-labels-market",
+      "title": "water dissolvable labels market",
+      "normalized_title": "water dissolvable labels",
+      "singular_title": "water dissolvable label"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-corrugated-packaging-industry-analysis-in-korea",
+      "title": "heavy duty corrugated packaging industry analysis in korea",
+      "normalized_title": "heavy duty corrugated packaging korea",
+      "singular_title": "heavy duty corrugated packaging korea"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/heavy-duty-corrugated-packaging-industry-analysis-in-western-europe",
+      "title": "heavy duty corrugated packaging industry analysis in western europe",
+      "normalized_title": "heavy duty corrugated packaging western europe",
+      "singular_title": "heavy duty corrugated packaging western europe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/glass-prefilled-syringes-and-glass-vials-packaging-equipment-industry-analysis-in-europe",
+      "title": "glass prefilled syringes and glass vials packaging equipment industry analysis in europe",
+      "normalized_title": "glass prefilled syringes glass vials packaging equipment europe",
+      "singular_title": "glass prefilled syringe glass vial packaging equipment europe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/premade-pouch-packaging-industry-analysis-in-western-europe",
+      "title": "premade pouch packaging industry analysis in western europe",
+      "normalized_title": "premade pouch packaging western europe",
+      "singular_title": "premade pouch packaging western europe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stretch-film-industry-analysis-in-korea",
+      "title": "stretch film industry analysis in korea",
+      "normalized_title": "stretch film korea",
+      "singular_title": "stretch film korea"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stretch-film-industry-analysis-in-western-europe",
+      "title": "stretch film industry analysis in western europe",
+      "normalized_title": "stretch film western europe",
+      "singular_title": "stretch film western europe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/demand-and-trend-analysis-of-disposable-cutlery-in-japan",
+      "title": "demand and trend analysis of disposable cutlery in japan",
+      "normalized_title": "demand trend disposable cutlery japan",
+      "singular_title": "demand trend disposable cutlery japan"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/teabag-envelope-market",
+      "title": "teabag envelope market",
+      "normalized_title": "teabag envelope",
+      "singular_title": "teabag envelope"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/soft-pack-label-market",
+      "title": "soft pack label market",
+      "normalized_title": "soft pack label",
+      "singular_title": "soft pack label"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/booklet-label-industry-analysis-in-europe",
+      "title": "booklet label industry analysis in europe",
+      "normalized_title": "booklet label europe",
+      "singular_title": "booklet label europe"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/track-and-trace-packaging-market-share-analysis",
       "title": "track and trace packaging market share analysis",
       "normalized_title": "track trace packaging share",
@@ -198002,90 +198056,6 @@
       "singular_title": "pet material packaging share"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/bioplastic-packaging-bag-market",
-      "title": "bioplastic packaging bag market",
-      "normalized_title": "bioplastic packaging bag",
-      "singular_title": "bioplastic packaging bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/teabag-envelope-market",
-      "title": "teabag envelope market",
-      "normalized_title": "teabag envelope",
-      "singular_title": "teabag envelope"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/soft-pack-label-market",
-      "title": "soft pack label market",
-      "normalized_title": "soft pack label",
-      "singular_title": "soft pack label"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/booklet-label-industry-analysis-in-europe",
-      "title": "booklet label industry analysis in europe",
-      "normalized_title": "booklet label europe",
-      "singular_title": "booklet label europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/beveled-bottles-market",
-      "title": "beveled bottles market",
-      "normalized_title": "beveled bottles",
-      "singular_title": "beveled bottle"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/balsam-bottle-market",
-      "title": "balsam bottle market",
-      "normalized_title": "balsam bottle",
-      "singular_title": "balsam bottle"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/barrel-liner-market",
-      "title": "barrel liner market",
-      "normalized_title": "barrel liner",
-      "singular_title": "barrel liner"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/barrier-coated-paper-industry-analysis-in-western-europe",
-      "title": "barrier coated paper industry analysis in western europe",
-      "normalized_title": "barrier coated paper western europe",
-      "singular_title": "barrier coated paper western europe"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/plastic-pail-industry-analysis-in-vietnam",
-      "title": "plastic pail industry analysis in vietnam",
-      "normalized_title": "plastic pail vietnam",
-      "singular_title": "plastic pail vietnam"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/non-cushioned-mailer-market",
-      "title": "non cushioned mailer market",
-      "normalized_title": "non cushioned mailer",
-      "singular_title": "non cushioned mailer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/toy-bag-market",
-      "title": "toy bag market",
-      "normalized_title": "toy bag",
-      "singular_title": "toy bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pallet-wrap-industry-analysis-in-japan",
-      "title": "pallet wrap industry analysis in japan",
-      "normalized_title": "pallet wrap japan",
-      "singular_title": "pallet wrap japan"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pallet-wrap-industry-analysis-in-korea",
-      "title": "pallet wrap industry analysis in korea",
-      "normalized_title": "pallet wrap korea",
-      "singular_title": "pallet wrap korea"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/premade-pouch-packaging-industry-analysis-in-korea",
-      "title": "premade pouch packaging industry analysis in korea",
-      "normalized_title": "premade pouch packaging korea",
-      "singular_title": "premade pouch packaging korea"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/lubricant-packaging-market-share-analysis",
       "title": "lubricant packaging market share analysis",
       "normalized_title": "lubricant packaging share",
@@ -198230,10 +198200,52 @@
       "singular_title": "cider packaging share"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/green-packaging-film-market",
-      "title": "green packaging film market",
-      "normalized_title": "green packaging film",
-      "singular_title": "green packaging film"
+      "url": "https://www.futuremarketinsights.com/reports/beveled-bottles-market",
+      "title": "beveled bottles market",
+      "normalized_title": "beveled bottles",
+      "singular_title": "beveled bottle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/balsam-bottle-market",
+      "title": "balsam bottle market",
+      "normalized_title": "balsam bottle",
+      "singular_title": "balsam bottle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/barrier-coated-paper-industry-analysis-in-western-europe",
+      "title": "barrier coated paper industry analysis in western europe",
+      "normalized_title": "barrier coated paper western europe",
+      "singular_title": "barrier coated paper western europe"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/plastic-pail-industry-analysis-in-vietnam",
+      "title": "plastic pail industry analysis in vietnam",
+      "normalized_title": "plastic pail vietnam",
+      "singular_title": "plastic pail vietnam"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/toy-bag-market",
+      "title": "toy bag market",
+      "normalized_title": "toy bag",
+      "singular_title": "toy bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pallet-wrap-industry-analysis-in-japan",
+      "title": "pallet wrap industry analysis in japan",
+      "normalized_title": "pallet wrap japan",
+      "singular_title": "pallet wrap japan"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pallet-wrap-industry-analysis-in-korea",
+      "title": "pallet wrap industry analysis in korea",
+      "normalized_title": "pallet wrap korea",
+      "singular_title": "pallet wrap korea"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/premade-pouch-packaging-industry-analysis-in-korea",
+      "title": "premade pouch packaging industry analysis in korea",
+      "normalized_title": "premade pouch packaging korea",
+      "singular_title": "premade pouch packaging korea"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/magazine-and-literature-bag-market",
@@ -202070,22 +202082,10 @@
       "singular_title": "usa pump dispenser"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/foldable-mailer-box-market",
-      "title": "foldable mailer box market",
-      "normalized_title": "foldable mailer box",
-      "singular_title": "foldable mailer box"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/unidirectional-tape-market-share-analysis",
       "title": "unidirectional tape market share analysis",
       "normalized_title": "unidirectional tape share",
       "singular_title": "unidirectional tape share"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-storage-bags-market",
-      "title": "food storage bags market",
-      "normalized_title": "food storage bags",
-      "singular_title": "food storage bag"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/non-woven-fabrics-market",
