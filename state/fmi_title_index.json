@@ -1,6 +1,252 @@
 {
-  "refreshed_at": "2026-12-22T08:54:05.771214+00:00",
+  "refreshed_at": "2026-12-23T08:47:10.594280+00:00",
   "titles": [
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bio-rational-fungicides-market",
+      "title": "bio rational fungicides market",
+      "normalized_title": "bio rational fungicides",
+      "singular_title": "bio rational fungicide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/poly-cotton-fabric-market",
+      "title": "poly cotton fabric market",
+      "normalized_title": "poly cotton fabric",
+      "singular_title": "poly cotton fabric"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/inorganic-fungicide-market",
+      "title": "inorganic fungicide market",
+      "normalized_title": "inorganic fungicide",
+      "singular_title": "inorganic fungicide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/foundry-additives-market",
+      "title": "foundry additives market",
+      "normalized_title": "foundry additives",
+      "singular_title": "foundry additive"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/polyimide-fibers-market",
+      "title": "polyimide fibers market",
+      "normalized_title": "polyimide fibers",
+      "singular_title": "polyimide fiber"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/sulphur-hexafluoride-market",
+      "title": "sulphur hexafluoride market",
+      "normalized_title": "sulphur hexafluoride",
+      "singular_title": "sulphur hexafluoride"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/high-performance-refinery-additives-market",
+      "title": "high performance refinery additives market",
+      "normalized_title": "high performance refinery additives",
+      "singular_title": "high performance refinery additive"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/microfiber-synthetic-leather-market",
+      "title": "microfiber synthetic leather market",
+      "normalized_title": "microfiber synthetic leather",
+      "singular_title": "microfiber synthetic leather"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cetrimonium-bromide-market",
+      "title": "cetrimonium bromide market",
+      "normalized_title": "cetrimonium bromide",
+      "singular_title": "cetrimonium bromide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/phthalate-and-non-phthalate-plasticizers-market",
+      "title": "phthalate and non phthalate plasticizers market",
+      "normalized_title": "phthalate non phthalate plasticizers",
+      "singular_title": "phthalate non phthalate plasticizer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/acid-dyes-market",
+      "title": "acid dyes market",
+      "normalized_title": "acid dyes",
+      "singular_title": "acid dye"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/electric-insulators-market",
+      "title": "electric insulators market",
+      "normalized_title": "electric insulators",
+      "singular_title": "electric insulator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/oilfield-surfactants-market",
+      "title": "oilfield surfactants market",
+      "normalized_title": "oilfield surfactants",
+      "singular_title": "oilfield surfactant"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/activated-bleaching-earth-market",
+      "title": "activated bleaching earth market",
+      "normalized_title": "activated bleaching earth",
+      "singular_title": "activated bleaching earth"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/high-purity-solvents-market",
+      "title": "high purity solvents market",
+      "normalized_title": "high purity solvents",
+      "singular_title": "high purity solvent"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/aramid-fiber-market",
+      "title": "aramid fiber market",
+      "normalized_title": "aramid fiber",
+      "singular_title": "aramid fiber"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/potassium-hydrogen-fluoride-market",
+      "title": "potassium hydrogen fluoride market",
+      "normalized_title": "potassium hydrogen fluoride",
+      "singular_title": "potassium hydrogen fluoride"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/benzyl-trimethyl-ammonium-chloride-market",
+      "title": "benzyl trimethyl ammonium chloride market",
+      "normalized_title": "benzyl trimethyl ammonium chloride",
+      "singular_title": "benzyl trimethyl ammonium chloride"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/polyester-resin-dispersion-market",
+      "title": "polyester resin dispersion market",
+      "normalized_title": "polyester resin dispersion",
+      "singular_title": "polyester resin dispersion"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/organo-modified-bentonite-market",
+      "title": "organo modified bentonite market",
+      "normalized_title": "organo modified bentonite",
+      "singular_title": "organo modified bentonite"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/silage-inoculants-and-enzymes-market",
+      "title": "silage inoculants and enzymes market",
+      "normalized_title": "silage inoculants enzymes",
+      "singular_title": "silage inoculant enzyme"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nonwoven-polyester-fabric-market",
+      "title": "nonwoven polyester fabric market",
+      "normalized_title": "nonwoven polyester fabric",
+      "singular_title": "nonwoven polyester fabric"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/akd-emulsifier-market",
+      "title": "akd emulsifier market",
+      "normalized_title": "akd emulsifier",
+      "singular_title": "akd emulsifier"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/precipitated-barium-sulphate-market",
+      "title": "precipitated barium sulphate market",
+      "normalized_title": "precipitated barium sulphate",
+      "singular_title": "precipitated barium sulphate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/octyl-alcohol-market",
+      "title": "octyl alcohol market",
+      "normalized_title": "octyl alcohol",
+      "singular_title": "octyl alcohol"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/acetal-copolymers-market",
+      "title": "acetal copolymers market",
+      "normalized_title": "acetal copolymers",
+      "singular_title": "acetal copolymer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/acesulfame-potassium-market",
+      "title": "acesulfame potassium market",
+      "normalized_title": "acesulfame potassium",
+      "singular_title": "acesulfame potassium"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/electrical-steel-coatings-market",
+      "title": "electrical steel coatings market",
+      "normalized_title": "electrical steel coatings",
+      "singular_title": "electrical steel coating"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/zeolite-for-detergents-market",
+      "title": "zeolite for detergents market",
+      "normalized_title": "zeolite detergents",
+      "singular_title": "zeolite detergent"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/alcohol-ethoxylates-market",
+      "title": "alcohol ethoxylates market",
+      "normalized_title": "alcohol ethoxylates",
+      "singular_title": "alcohol ethoxylate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/environmental-remediation-technology-market",
+      "title": "environmental remediation technology market",
+      "normalized_title": "environmental remediation technology",
+      "singular_title": "environmental remediation technology"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/phosphorus-pentasulfide-market",
+      "title": "phosphorus pentasulfide market",
+      "normalized_title": "phosphorus pentasulfide",
+      "singular_title": "phosphorus pentasulfide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gold-plating-chemicals-market",
+      "title": "gold plating chemicals market",
+      "normalized_title": "gold plating chemicals",
+      "singular_title": "gold plating chemical"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/oilfield-production-chemicals-market",
+      "title": "oilfield production chemicals market",
+      "normalized_title": "oilfield production chemicals",
+      "singular_title": "oilfield production chemical"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/uv-coatings-market",
+      "title": "uv coatings market",
+      "normalized_title": "uv coatings",
+      "singular_title": "uv coating"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/teak-decking-market",
+      "title": "teak decking market",
+      "normalized_title": "teak decking",
+      "singular_title": "teak decking"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gas-hydrates-market",
+      "title": "gas hydrates market",
+      "normalized_title": "gas hydrates",
+      "singular_title": "gas hydrate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/salt-content-reduction-ingredients-market",
+      "title": "salt content reduction ingredients market",
+      "normalized_title": "salt content reduction ingredients",
+      "singular_title": "salt content reduction ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/carbamate-insecticides-market",
+      "title": "carbamate insecticides market",
+      "normalized_title": "carbamate insecticides",
+      "singular_title": "carbamate insecticide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/teaseed-cake-market",
+      "title": "teaseed cake market",
+      "normalized_title": "teaseed cake",
+      "singular_title": "teaseed cake"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/carbon-fiber-composites-market",
+      "title": "carbon fiber composites market",
+      "normalized_title": "carbon fiber composites",
+      "singular_title": "carbon fiber composite"
+    },
     {
       "url": "https://www.futuremarketinsights.com/reports/carbon-black-market",
       "title": "carbon black market",
@@ -4152,12 +4398,6 @@
       "title": "electroplating market",
       "normalized_title": "electroplating",
       "singular_title": "electroplating"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/carbon-fiber-composites-market",
-      "title": "carbon fiber composites market",
-      "normalized_title": "carbon fiber composites",
-      "singular_title": "carbon fiber composite"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/global-glass-fiber-reinforced-plastic-composites-market",
@@ -21680,12 +21920,6 @@
       "singular_title": "agricultural microbial"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/oilfield-surfactants-market",
-      "title": "oilfield surfactants market",
-      "normalized_title": "oilfield surfactants",
-      "singular_title": "oilfield surfactant"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/cocoa-based-polyphenols-market",
       "title": "cocoa based polyphenols market",
       "normalized_title": "cocoa based polyphenols",
@@ -22118,12 +22352,6 @@
       "singular_title": "high pressure seal"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/gas-hydrates-market",
-      "title": "gas hydrates market",
-      "normalized_title": "gas hydrates",
-      "singular_title": "gas hydrate"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/aircraft-textile-market",
       "title": "aircraft textile market",
       "normalized_title": "aircraft textile",
@@ -22466,18 +22694,6 @@
       "singular_title": "ground precipitated calcium carbonate united state"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/polyimide-fibers-market",
-      "title": "polyimide fibers market",
-      "normalized_title": "polyimide fibers",
-      "singular_title": "polyimide fiber"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/activated-bleaching-earth-market",
-      "title": "activated bleaching earth market",
-      "normalized_title": "activated bleaching earth",
-      "singular_title": "activated bleaching earth"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/plaster-accelerator-market",
       "title": "plaster accelerator market",
       "normalized_title": "plaster accelerator",
@@ -22580,12 +22796,6 @@
       "singular_title": "zinc sulphate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/aramid-fiber-market",
-      "title": "aramid fiber market",
-      "normalized_title": "aramid fiber",
-      "singular_title": "aramid fiber"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/bioresorbable-polymers-market",
       "title": "bioresorbable polymers market",
       "normalized_title": "bioresorbable polymers",
@@ -22682,12 +22892,6 @@
       "singular_title": "hydrazine hydrate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/organo-modified-bentonite-market",
-      "title": "organo modified bentonite market",
-      "normalized_title": "organo modified bentonite",
-      "singular_title": "organo modified bentonite"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/carbon-steel-industry-analysis-in-north-america",
       "title": "carbon steel industry analysis in north america",
       "normalized_title": "carbon steel north america",
@@ -22770,24 +22974,6 @@
       "title": "polycrystalline silicon market",
       "normalized_title": "polycrystalline silicon",
       "singular_title": "polycrystalline silicon"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/oilfield-production-chemicals-market",
-      "title": "oilfield production chemicals market",
-      "normalized_title": "oilfield production chemicals",
-      "singular_title": "oilfield production chemical"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/phosphorus-pentasulfide-market",
-      "title": "phosphorus pentasulfide market",
-      "normalized_title": "phosphorus pentasulfide",
-      "singular_title": "phosphorus pentasulfide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/teaseed-cake-market",
-      "title": "teaseed cake market",
-      "normalized_title": "teaseed cake",
-      "singular_title": "teaseed cake"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/insulated-glass-market",
@@ -22988,12 +23174,6 @@
       "singular_title": "potassium carbonate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/nonwoven-polyester-fabric-market",
-      "title": "nonwoven polyester fabric market",
-      "normalized_title": "nonwoven polyester fabric",
-      "singular_title": "nonwoven polyester fabric"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/polyunsaturated-fatty-acids-market",
       "title": "polyunsaturated fatty acids market",
       "normalized_title": "polyunsaturated fatty acids",
@@ -23010,12 +23190,6 @@
       "title": "low dosage hydrate inhibitors market",
       "normalized_title": "low dosage hydrate inhibitors",
       "singular_title": "low dosage hydrate inhibitor"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/environmental-remediation-technology-market",
-      "title": "environmental remediation technology market",
-      "normalized_title": "environmental remediation technology",
-      "singular_title": "environmental remediation technology"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/ferrous-sulfate-market",
@@ -23136,18 +23310,6 @@
       "title": "western european buyers eying asian suppliers for uninterrupted ammonium sulphate supply market",
       "normalized_title": "western european buyers eying asian suppliers uninterrupted ammonium sulphate supply",
       "singular_title": "western european buyer eying asian supplier uninterrupted ammonium sulphate supply"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/carbamate-insecticides-market",
-      "title": "carbamate insecticides market",
-      "normalized_title": "carbamate insecticides",
-      "singular_title": "carbamate insecticide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/inorganic-fungicide-market",
-      "title": "inorganic fungicide market",
-      "normalized_title": "inorganic fungicide",
-      "singular_title": "inorganic fungicide"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/industrial-and-institutional-hand-hygiene-chemicals-market",
@@ -23306,18 +23468,6 @@
       "singular_title": "sorbitan laurate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/potassium-hydrogen-fluoride-market",
-      "title": "potassium hydrogen fluoride market",
-      "normalized_title": "potassium hydrogen fluoride",
-      "singular_title": "potassium hydrogen fluoride"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/precipitated-barium-sulphate-market",
-      "title": "precipitated barium sulphate market",
-      "normalized_title": "precipitated barium sulphate",
-      "singular_title": "precipitated barium sulphate"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/non-linear-optical-polymers-market",
       "title": "non linear optical polymers market",
       "normalized_title": "non linear optical polymers",
@@ -23364,12 +23514,6 @@
       "title": "ink receptive coatings market",
       "normalized_title": "ink receptive coatings",
       "singular_title": "ink receptive coating"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/poly-cotton-fabric-market",
-      "title": "poly cotton fabric market",
-      "normalized_title": "poly cotton fabric",
-      "singular_title": "poly cotton fabric"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/nickel-cobalt-aluminum-market",
@@ -23426,12 +23570,6 @@
       "singular_title": "biocompatible polymer"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/gold-plating-chemicals-market",
-      "title": "gold plating chemicals market",
-      "normalized_title": "gold plating chemicals",
-      "singular_title": "gold plating chemical"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/fluorescent-brightening-agents-market",
       "title": "fluorescent brightening agents market",
       "normalized_title": "fluorescent brightening agents",
@@ -23448,12 +23586,6 @@
       "title": "high temperature alloys market",
       "normalized_title": "high temperature alloys",
       "singular_title": "high temperature alloy"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/high-purity-solvents-market",
-      "title": "high purity solvents market",
-      "normalized_title": "high purity solvents",
-      "singular_title": "high purity solvent"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/wood-preservative-chemicals-and-coatings-active-ingredients-market",
@@ -23492,12 +23624,6 @@
       "singular_title": "pv module encapsulant film"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/phthalate-and-non-phthalate-plasticizers-market",
-      "title": "phthalate and non phthalate plasticizers market",
-      "normalized_title": "phthalate non phthalate plasticizers",
-      "singular_title": "phthalate non phthalate plasticizer"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/pour-point-depressants-market",
       "title": "pour point depressants market",
       "normalized_title": "pour point depressants",
@@ -23532,18 +23658,6 @@
       "title": "high performance catalyst market",
       "normalized_title": "high performance catalyst",
       "singular_title": "high performance catalyst"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/high-performance-refinery-additives-market",
-      "title": "high performance refinery additives market",
-      "normalized_title": "high performance refinery additives",
-      "singular_title": "high performance refinery additive"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/silage-inoculants-and-enzymes-market",
-      "title": "silage inoculants and enzymes market",
-      "normalized_title": "silage inoculants enzymes",
-      "singular_title": "silage inoculant enzyme"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/industrial-tape-market",
@@ -23582,30 +23696,6 @@
       "singular_title": "colloidal alumina"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/polyester-resin-dispersion-market",
-      "title": "polyester resin dispersion market",
-      "normalized_title": "polyester resin dispersion",
-      "singular_title": "polyester resin dispersion"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cetrimonium-bromide-market",
-      "title": "cetrimonium bromide market",
-      "normalized_title": "cetrimonium bromide",
-      "singular_title": "cetrimonium bromide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bio-rational-fungicides-market",
-      "title": "bio rational fungicides market",
-      "normalized_title": "bio rational fungicides",
-      "singular_title": "bio rational fungicide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/benzyl-trimethyl-ammonium-chloride-market",
-      "title": "benzyl trimethyl ammonium chloride market",
-      "normalized_title": "benzyl trimethyl ammonium chloride",
-      "singular_title": "benzyl trimethyl ammonium chloride"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/germany-refinery-catalyst-market",
       "title": "germany refinery catalyst market",
       "normalized_title": "germany refinery catalyst",
@@ -23636,12 +23726,6 @@
       "singular_title": "arylamide pigment"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/salt-content-reduction-ingredients-market",
-      "title": "salt content reduction ingredients market",
-      "normalized_title": "salt content reduction ingredients",
-      "singular_title": "salt content reduction ingredient"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/anodized-titanium-market",
       "title": "anodized titanium market",
       "normalized_title": "anodized titanium",
@@ -23660,12 +23744,6 @@
       "singular_title": "antimicrobial coil coating"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/akd-emulsifier-market",
-      "title": "akd emulsifier market",
-      "normalized_title": "akd emulsifier",
-      "singular_title": "akd emulsifier"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/united-kingdom-plastomers-market",
       "title": "united kingdom plastomers market",
       "normalized_title": "united kingdom plastomers",
@@ -23678,12 +23756,6 @@
       "singular_title": "medical plastic turkiye"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/acid-dyes-market",
-      "title": "acid dyes market",
-      "normalized_title": "acid dyes",
-      "singular_title": "acid dye"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/gcc-hydrochloric-acid-market",
       "title": "gcc hydrochloric acid market",
       "normalized_title": "gcc hydrochloric acid",
@@ -23694,18 +23766,6 @@
       "title": "marble and granite industry analysis in ksa",
       "normalized_title": "marble granite ksa",
       "singular_title": "marble granite ksa"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/uv-coatings-market",
-      "title": "uv coatings market",
-      "normalized_title": "uv coatings",
-      "singular_title": "uv coating"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/acetal-copolymers-market",
-      "title": "acetal copolymers market",
-      "normalized_title": "acetal copolymers",
-      "singular_title": "acetal copolymer"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/acetyl-serine-market",
@@ -23732,28 +23792,10 @@
       "singular_title": "decorative ink"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/electric-insulators-market",
-      "title": "electric insulators market",
-      "normalized_title": "electric insulators",
-      "singular_title": "electric insulator"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/surface-disinfectant-products-market",
       "title": "surface disinfectant products market",
       "normalized_title": "surface disinfectant products",
       "singular_title": "surface disinfectant product"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/teak-decking-market",
-      "title": "teak decking market",
-      "normalized_title": "teak decking",
-      "singular_title": "teak decking"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/sulphur-hexafluoride-market",
-      "title": "sulphur hexafluoride market",
-      "normalized_title": "sulphur hexafluoride",
-      "singular_title": "sulphur hexafluoride"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/soil-stabilization-materials-market",
@@ -23772,12 +23814,6 @@
       "title": "gcc calcium oxide market",
       "normalized_title": "gcc calcium oxide",
       "singular_title": "gcc calcium oxide"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/octyl-alcohol-market",
-      "title": "octyl alcohol market",
-      "normalized_title": "octyl alcohol",
-      "singular_title": "octyl alcohol"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/coated-fabrics-defense-market",
@@ -23808,12 +23844,6 @@
       "title": "chlorotoluene market share analysis",
       "normalized_title": "chlorotoluene share",
       "singular_title": "chlorotoluene share"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/acesulfame-potassium-market",
-      "title": "acesulfame potassium market",
-      "normalized_title": "acesulfame potassium",
-      "singular_title": "acesulfame potassium"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/japan-bio-plasticizers-market",
@@ -24440,12 +24470,6 @@
       "singular_title": "asean synthetic quartz"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/microfiber-synthetic-leather-market",
-      "title": "microfiber synthetic leather market",
-      "normalized_title": "microfiber synthetic leather",
-      "singular_title": "microfiber synthetic leather"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/germany-synthetic-quartz-market",
       "title": "germany synthetic quartz market",
       "normalized_title": "germany synthetic quartz",
@@ -24462,24 +24486,6 @@
       "title": "uk synthetic quartz market",
       "normalized_title": "uk synthetic quartz",
       "singular_title": "uk synthetic quartz"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/electrical-steel-coatings-market",
-      "title": "electrical steel coatings market",
-      "normalized_title": "electrical steel coatings",
-      "singular_title": "electrical steel coating"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/zeolite-for-detergents-market",
-      "title": "zeolite for detergents market",
-      "normalized_title": "zeolite detergents",
-      "singular_title": "zeolite detergent"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/alcohol-ethoxylates-market",
-      "title": "alcohol ethoxylates market",
-      "normalized_title": "alcohol ethoxylates",
-      "singular_title": "alcohol ethoxylate"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/carbon-fibre-composites-prosthetics-market",
@@ -25398,12 +25404,6 @@
       "title": "ceramic additives market",
       "normalized_title": "ceramic additives",
       "singular_title": "ceramic additive"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/foundry-additives-market",
-      "title": "foundry additives market",
-      "normalized_title": "foundry additives",
-      "singular_title": "foundry additive"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/organophosphate-pesticides-market",
@@ -27444,6 +27444,18 @@
       "title": "middle east 3d printing materials market",
       "normalized_title": "middle east 3d printing materials",
       "singular_title": "middle east 3d printing material"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cloud-computing-market",
+      "title": "cloud computing market",
+      "normalized_title": "cloud computing",
+      "singular_title": "cloud computing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/digital-transformation-market",
+      "title": "digital transformation market",
+      "normalized_title": "digital transformation",
+      "singular_title": "digital transformation"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/drone-delivery-services-market",
@@ -29970,12 +29982,6 @@
       "title": "it asset disposition market",
       "normalized_title": "it asset disposition",
       "singular_title": "it asset disposition"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cloud-computing-market",
-      "title": "cloud computing market",
-      "normalized_title": "cloud computing",
-      "singular_title": "cloud computing"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/scm-bpo-market",
@@ -41984,12 +41990,6 @@
       "singular_title": "semiconductor bonding"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/digital-transformation-market",
-      "title": "digital transformation market",
-      "normalized_title": "digital transformation",
-      "singular_title": "digital transformation"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/wealth-management-platform-market",
       "title": "wealth management platform market",
       "normalized_title": "wealth management platform",
@@ -52314,6 +52314,126 @@
       "title": "russian it software and services market",
       "normalized_title": "russian it software services",
       "singular_title": "russian it software service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/power-tool-gears-market",
+      "title": "power tool gears market",
+      "normalized_title": "power tool gears",
+      "singular_title": "power tool gear"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fuse-combination-unit-market",
+      "title": "fuse combination unit market",
+      "normalized_title": "fuse combination unit",
+      "singular_title": "fuse combination unit"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/terrain-awareness-and-warning-system-market",
+      "title": "terrain awareness and warning system market",
+      "normalized_title": "terrain awareness warning system",
+      "singular_title": "terrain awareness warning system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/industrial-paper-cutter-market",
+      "title": "industrial paper cutter market",
+      "normalized_title": "industrial paper cutter",
+      "singular_title": "industrial paper cutter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rainscreen-cladding-market",
+      "title": "rainscreen cladding market",
+      "normalized_title": "rainscreen cladding",
+      "singular_title": "rainscreen cladding"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rubber-conveyor-belt-market",
+      "title": "rubber conveyor belt market",
+      "normalized_title": "rubber conveyor belt",
+      "singular_title": "rubber conveyor belt"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fume-and-smoke-collectors-market",
+      "title": "fume and smoke collectors market",
+      "normalized_title": "fume smoke collectors",
+      "singular_title": "fume smoke collector"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/automated-container-terminal-market",
+      "title": "automated container terminal market",
+      "normalized_title": "automated container terminal",
+      "singular_title": "automated container terminal"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/industrial-power-monitoring-system-market",
+      "title": "industrial power monitoring system market",
+      "normalized_title": "industrial power monitoring system",
+      "singular_title": "industrial power monitoring system"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/deployable-military-shelter-market",
+      "title": "deployable military shelter market",
+      "normalized_title": "deployable military shelter",
+      "singular_title": "deployable military shelter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vertical-mast-lifts-market",
+      "title": "vertical mast lifts market",
+      "normalized_title": "vertical mast lifts",
+      "singular_title": "vertical mast lift"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/airfield-fencing-market",
+      "title": "airfield fencing market",
+      "normalized_title": "airfield fencing",
+      "singular_title": "airfield fencing"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/airborne-fire-control-radar-market",
+      "title": "airborne fire control radar market",
+      "normalized_title": "airborne fire control radar",
+      "singular_title": "airborne fire control radar"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/audible-and-visual-signaling-devices-market",
+      "title": "audible and visual signaling devices market",
+      "normalized_title": "audible visual signaling devices",
+      "singular_title": "audible visual signaling device"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/selective-laser-sintering-equipment-market",
+      "title": "selective laser sintering equipment market",
+      "normalized_title": "selective laser sintering equipment",
+      "singular_title": "selective laser sintering equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cable-connectors-and-adapters-market",
+      "title": "cable connectors and adapters market",
+      "normalized_title": "cable connectors adapters",
+      "singular_title": "cable connector adapter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/residential-boiler-market",
+      "title": "residential boiler market",
+      "normalized_title": "residential boiler",
+      "singular_title": "residential boiler"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/centrifugal-separator-market",
+      "title": "centrifugal separator market",
+      "normalized_title": "centrifugal separator",
+      "singular_title": "centrifugal separator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/outdoor-residential-switchgear-market",
+      "title": "outdoor residential switchgear market",
+      "normalized_title": "outdoor residential switchgear",
+      "singular_title": "outdoor residential switchgear"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hedge-trimmers-market",
+      "title": "hedge trimmers market",
+      "normalized_title": "hedge trimmers",
+      "singular_title": "hedge trimmer"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/cryogenic-valves-market",
@@ -67982,12 +68102,6 @@
       "singular_title": "storage tank equipment"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/outdoor-residential-switchgear-market",
-      "title": "outdoor residential switchgear market",
-      "normalized_title": "outdoor residential switchgear",
-      "singular_title": "outdoor residential switchgear"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/satellite-manufacturing-market",
       "title": "satellite manufacturing market",
       "normalized_title": "satellite manufacturing",
@@ -67998,12 +68112,6 @@
       "title": "warm edge spacer market",
       "normalized_title": "warm edge spacer",
       "singular_title": "warm edge spacer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/airborne-fire-control-radar-market",
-      "title": "airborne fire control radar market",
-      "normalized_title": "airborne fire control radar",
-      "singular_title": "airborne fire control radar"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/robot-sensor-market",
@@ -69548,12 +69656,6 @@
       "singular_title": "safety valve"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/rubber-conveyor-belt-market",
-      "title": "rubber conveyor belt market",
-      "normalized_title": "rubber conveyor belt",
-      "singular_title": "rubber conveyor belt"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/ring-rolling-products-market",
       "title": "ring rolling products market",
       "normalized_title": "ring rolling products",
@@ -69992,12 +70094,6 @@
       "singular_title": "hss tool"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/hedge-trimmers-market",
-      "title": "hedge trimmers market",
-      "normalized_title": "hedge trimmers",
-      "singular_title": "hedge trimmer"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/heavy-duty-heat-pump-market",
       "title": "heavy duty heat pump market",
       "normalized_title": "heavy duty heat pump",
@@ -70068,12 +70164,6 @@
       "title": "surge tanks market",
       "normalized_title": "surge tanks",
       "singular_title": "surge tank"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/power-tool-gears-market",
-      "title": "power tool gears market",
-      "normalized_title": "power tool gears",
-      "singular_title": "power tool gear"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/industrial-brakes-and-clutches-market",
@@ -70274,12 +70364,6 @@
       "singular_title": "water source heat pump"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/terrain-awareness-and-warning-system-market",
-      "title": "terrain awareness and warning system market",
-      "normalized_title": "terrain awareness warning system",
-      "singular_title": "terrain awareness warning system"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/optical-modulators-market",
       "title": "optical modulators market",
       "normalized_title": "optical modulators",
@@ -70364,12 +70448,6 @@
       "singular_title": "supplied air respirator"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/fuse-combination-unit-market",
-      "title": "fuse combination unit market",
-      "normalized_title": "fuse combination unit",
-      "singular_title": "fuse combination unit"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/heat-resistant-led-lights-market",
       "title": "heat resistant led lights market",
       "normalized_title": "heat resistant led lights",
@@ -70392,12 +70470,6 @@
       "title": "work piece pre heater market",
       "normalized_title": "work piece pre heater",
       "singular_title": "work piece pre heater"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vertical-mast-lifts-market",
-      "title": "vertical mast lifts market",
-      "normalized_title": "vertical mast lifts",
-      "singular_title": "vertical mast lift"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/power-distribution-automation-components-market",
@@ -70442,12 +70514,6 @@
       "singular_title": "brush motor control unit"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/industrial-power-monitoring-system-market",
-      "title": "industrial power monitoring system market",
-      "normalized_title": "industrial power monitoring system",
-      "singular_title": "industrial power monitoring system"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/packaging-machine-heaters-market",
       "title": "packaging machine heaters market",
       "normalized_title": "packaging machine heaters",
@@ -70466,12 +70532,6 @@
       "singular_title": "bridge expansion joint"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/deployable-military-shelter-market",
-      "title": "deployable military shelter market",
-      "normalized_title": "deployable military shelter",
-      "singular_title": "deployable military shelter"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/brush-rocker-market",
       "title": "brush rocker market",
       "normalized_title": "brush rocker",
@@ -70482,18 +70542,6 @@
       "title": "brazing strips market",
       "normalized_title": "brazing strips",
       "singular_title": "brazing strip"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fume-and-smoke-collectors-market",
-      "title": "fume and smoke collectors market",
-      "normalized_title": "fume smoke collectors",
-      "singular_title": "fume smoke collector"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/audible-and-visual-signaling-devices-market",
-      "title": "audible and visual signaling devices market",
-      "normalized_title": "audible visual signaling devices",
-      "singular_title": "audible visual signaling device"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/helical-submerged-arc-welded-pipes-market",
@@ -70518,12 +70566,6 @@
       "title": "transmission sales market",
       "normalized_title": "transmission sales",
       "singular_title": "transmission sale"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/automated-container-terminal-market",
-      "title": "automated container terminal market",
-      "normalized_title": "automated container terminal",
-      "singular_title": "automated container terminal"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/industrial-fractional-horsepower-motors-market",
@@ -70580,12 +70622,6 @@
       "singular_title": "electric sub meter korea"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/airfield-fencing-market",
-      "title": "airfield fencing market",
-      "normalized_title": "airfield fencing",
-      "singular_title": "airfield fencing"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/safety-light-curtains-market",
       "title": "safety light curtains market",
       "normalized_title": "safety light curtains",
@@ -70596,12 +70632,6 @@
       "title": "industrial counter market",
       "normalized_title": "industrial counter",
       "singular_title": "industrial counter"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/industrial-paper-cutter-market",
-      "title": "industrial paper cutter market",
-      "normalized_title": "industrial paper cutter",
-      "singular_title": "industrial paper cutter"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/aerial-work-platform-industry-analysis-in-japan",
@@ -70628,30 +70658,6 @@
       "singular_title": "runway lighting"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/rainscreen-cladding-market",
-      "title": "rainscreen cladding market",
-      "normalized_title": "rainscreen cladding",
-      "singular_title": "rainscreen cladding"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/selective-laser-sintering-equipment-market",
-      "title": "selective laser sintering equipment market",
-      "normalized_title": "selective laser sintering equipment",
-      "singular_title": "selective laser sintering equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cable-connectors-and-adapters-market",
-      "title": "cable connectors and adapters market",
-      "normalized_title": "cable connectors adapters",
-      "singular_title": "cable connector adapter"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/centrifugal-separator-market",
-      "title": "centrifugal separator market",
-      "normalized_title": "centrifugal separator",
-      "singular_title": "centrifugal separator"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/commercial-refrigeration-equipment-industry-analysis-in-north-america",
       "title": "commercial refrigeration equipment industry analysis in north america",
       "normalized_title": "commercial refrigeration equipment north america",
@@ -70674,12 +70680,6 @@
       "title": "vertical turbine pump industry analysis in north america",
       "normalized_title": "vertical turbine pump north america",
       "singular_title": "vertical turbine pump north america"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/residential-boiler-market",
-      "title": "residential boiler market",
-      "normalized_title": "residential boiler",
-      "singular_title": "residential boiler"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/reference-designs-market",
@@ -106472,6 +106472,318 @@
       "singular_title": "india pou water purifier"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-marshmallows-market",
+      "title": "vegan marshmallows market",
+      "normalized_title": "vegan marshmallows",
+      "singular_title": "vegan marshmallow"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-donuts-market",
+      "title": "vegan donuts market",
+      "normalized_title": "vegan donuts",
+      "singular_title": "vegan donut"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-desserts-market",
+      "title": "vegan desserts market",
+      "normalized_title": "vegan desserts",
+      "singular_title": "vegan dessert"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-cookies-market",
+      "title": "vegan cookies market",
+      "normalized_title": "vegan cookies",
+      "singular_title": "vegan cooky"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-condensed-milk-market",
+      "title": "vegan condensed milk market",
+      "normalized_title": "vegan condensed milk",
+      "singular_title": "vegan condensed milk"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/passion-flower-extract-market",
+      "title": "passion flower extract market",
+      "normalized_title": "passion flower extract",
+      "singular_title": "passion flower extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/organic-food-and-beverages-market",
+      "title": "organic food and beverages market",
+      "normalized_title": "organic food beverages",
+      "singular_title": "organic food beverage"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hyperlocal-food-delivery",
+      "title": "hyperlocal food delivery",
+      "normalized_title": "hyperlocal food delivery",
+      "singular_title": "hyperlocal food delivery"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/online-food-delivery-services-market",
+      "title": "online food delivery services market",
+      "normalized_title": "online food delivery services",
+      "singular_title": "online food delivery service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hydrolyzed-egg-market",
+      "title": "hydrolyzed egg market",
+      "normalized_title": "hydrolyzed egg",
+      "singular_title": "hydrolyzed egg"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/no-fat-peanut-butter-market",
+      "title": "no fat peanut butter market",
+      "normalized_title": "no fat peanut butter",
+      "singular_title": "no fat peanut butter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nata-de-coco-market",
+      "title": "nata de coco market",
+      "normalized_title": "nata de coco",
+      "singular_title": "nata de coco"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/hydrolyzed-corn-protein-market",
+      "title": "hydrolyzed corn protein market",
+      "normalized_title": "hydrolyzed corn protein",
+      "singular_title": "hydrolyzed corn protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/home-baking-ingredients-market",
+      "title": "home baking ingredients market",
+      "normalized_title": "home baking ingredients",
+      "singular_title": "home baking ingredient"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/high-ratio-shortening-market",
+      "title": "high ratio shortening market",
+      "normalized_title": "high ratio shortening",
+      "singular_title": "high ratio shortening"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/green-tea-extracts-market",
+      "title": "green tea extracts market",
+      "normalized_title": "green tea extracts",
+      "singular_title": "green tea extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/paprika-color-market",
+      "title": "paprika color market",
+      "normalized_title": "paprika color",
+      "singular_title": "paprika color"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cooking-wine-market",
+      "title": "cooking wine market",
+      "normalized_title": "cooking wine",
+      "singular_title": "cooking wine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stearoyl-lactylates-market",
+      "title": "stearoyl lactylates market",
+      "normalized_title": "stearoyl lactylates",
+      "singular_title": "stearoyl lactylate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rosemary-extracts-market",
+      "title": "rosemary extracts market",
+      "normalized_title": "rosemary extracts",
+      "singular_title": "rosemary extract"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/compound-horse-feedstuff-market",
+      "title": "compound horse feedstuff market",
+      "normalized_title": "compound horse feedstuff",
+      "singular_title": "compound horse feedstuff"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/paleo-food-market",
+      "title": "paleo food market",
+      "normalized_title": "paleo food",
+      "singular_title": "paleo food"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/frozen-mackerel-market",
+      "title": "frozen mackerel market",
+      "normalized_title": "frozen mackerel",
+      "singular_title": "frozen mackerel"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/organic-edible-oil-market",
+      "title": "organic edible oil market",
+      "normalized_title": "organic edible oil",
+      "singular_title": "organic edible oil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-service-coffee-market",
+      "title": "food service coffee market",
+      "normalized_title": "food service coffee",
+      "singular_title": "food service coffee"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-and-beverages-color-fixing-agents-market",
+      "title": "food and beverages color fixing agents market",
+      "normalized_title": "food beverages color fixing agents",
+      "singular_title": "food beverage color fixing agent"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/saw-palmetto-market",
+      "title": "saw palmetto market",
+      "normalized_title": "saw palmetto",
+      "singular_title": "saw palmetto"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/natural-pet-food-market",
+      "title": "natural pet food market",
+      "normalized_title": "natural pet food",
+      "singular_title": "natural pet food"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/sage-essential-oil-market",
+      "title": "sage essential oil market",
+      "normalized_title": "sage essential oil",
+      "singular_title": "sage essential oil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rice-based-products-market",
+      "title": "rice based products market",
+      "normalized_title": "rice based products",
+      "singular_title": "rice based product"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fish-collagen-peptides-market",
+      "title": "fish collagen peptides market",
+      "normalized_title": "fish collagen peptides",
+      "singular_title": "fish collagen peptide"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/rendered-poultry-products-market",
+      "title": "rendered poultry products market",
+      "normalized_title": "rendered poultry products",
+      "singular_title": "rendered poultry product"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/medium-chain-triglycerides-market",
+      "title": "medium chain triglycerides market",
+      "normalized_title": "medium chain triglycerides",
+      "singular_title": "medium chain triglyceride"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/elaeis-guineensis-kernel-oil-market",
+      "title": "elaeis guineensis kernel oil market",
+      "normalized_title": "elaeis guineensis kernel oil",
+      "singular_title": "elaeis guineensis kernel oil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/self-rising-flour-market",
+      "title": "self rising flour market",
+      "normalized_title": "self rising flour",
+      "singular_title": "self rising flour"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/low-calorie-cream-cheese-market",
+      "title": "low calorie cream cheese market",
+      "normalized_title": "low calorie cream cheese",
+      "singular_title": "low calorie cream cheese"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pork-flavors-market",
+      "title": "pork flavors market",
+      "normalized_title": "pork flavors",
+      "singular_title": "pork flavor"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/lactic-butter-market",
+      "title": "lactic butter market",
+      "normalized_title": "lactic butter",
+      "singular_title": "lactic butter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cultured-wheat-flour-market",
+      "title": "cultured wheat flour market",
+      "normalized_title": "cultured wheat flour",
+      "singular_title": "cultured wheat flour"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/punica-granatum-pomegranate-seed-oil-market",
+      "title": "punica granatum pomegranate seed oil market",
+      "normalized_title": "punica granatum pomegranate seed oil",
+      "singular_title": "punica granatum pomegranate seed oil"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/juice-concentrate-market",
+      "title": "juice concentrate market",
+      "normalized_title": "juice concentrate",
+      "singular_title": "juice concentrate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/polysorbate-40-market",
+      "title": "polysorbate 40 market",
+      "normalized_title": "polysorbate 40",
+      "singular_title": "polysorbate 40"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/craft-soda-market",
+      "title": "craft soda market",
+      "normalized_title": "craft soda",
+      "singular_title": "craft soda"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/seaweed-hydrocolloid-market",
+      "title": "seaweed hydrocolloid market",
+      "normalized_title": "seaweed hydrocolloid",
+      "singular_title": "seaweed hydrocolloid"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/plant-based-bars-market",
+      "title": "plant based bars market",
+      "normalized_title": "plant based bars",
+      "singular_title": "plant based bar"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/industrial-margarine-market",
+      "title": "industrial margarine market",
+      "normalized_title": "industrial margarine",
+      "singular_title": "industrial margarine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pasta-and-noodles-market",
+      "title": "pasta and noodles market",
+      "normalized_title": "pasta noodles",
+      "singular_title": "pasta noodle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/seaweed-based-feed-market",
+      "title": "seaweed based feed market",
+      "normalized_title": "seaweed based feed",
+      "singular_title": "seaweed based feed"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/immune-health-supplements-market",
+      "title": "immune health supplements market",
+      "normalized_title": "immune health supplements",
+      "singular_title": "immune health supplement"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/anthocyanin-food-colors-market",
+      "title": "anthocyanin food colors market",
+      "normalized_title": "anthocyanin food colors",
+      "singular_title": "anthocyanin food color"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/acidified-whey-protein-market",
+      "title": "acidified whey protein market",
+      "normalized_title": "acidified whey protein",
+      "singular_title": "acidified whey protein"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegan-protein-bars-market",
+      "title": "vegan protein bars market",
+      "normalized_title": "vegan protein bars",
+      "singular_title": "vegan protein bar"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/distilled-monoglycerides-market",
       "title": "distilled monoglycerides market",
       "normalized_title": "distilled monoglycerides",
@@ -112970,12 +113282,6 @@
       "singular_title": "mango puree"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/organic-food-and-beverages-market",
-      "title": "organic food and beverages market",
-      "normalized_title": "organic food beverages",
-      "singular_title": "organic food beverage"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/scones-market",
       "title": "scones market",
       "normalized_title": "scones",
@@ -114518,12 +114824,6 @@
       "singular_title": "vegan chocolate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-protein-bars-market",
-      "title": "vegan protein bars market",
-      "normalized_title": "vegan protein bars",
-      "singular_title": "vegan protein bar"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/full-service-restaurants-market",
       "title": "full service restaurants market",
       "normalized_title": "full service restaurants",
@@ -114630,12 +114930,6 @@
       "title": "wine subscription market",
       "normalized_title": "wine subscription",
       "singular_title": "wine subscription"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/online-food-delivery-services-market",
-      "title": "online food delivery services market",
-      "normalized_title": "online food delivery services",
-      "singular_title": "online food delivery service"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/plant-based-burger-market",
@@ -133094,12 +133388,6 @@
       "singular_title": "jujube extract"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/elaeis-guineensis-kernel-oil-market",
-      "title": "elaeis guineensis kernel oil market",
-      "normalized_title": "elaeis guineensis kernel oil",
-      "singular_title": "elaeis guineensis kernel oil"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/sugar-beet-juice-extract-market",
       "title": "sugar beet juice extract market",
       "normalized_title": "sugar beet juice extract",
@@ -133202,12 +133490,6 @@
       "singular_title": "pumpkin spice product"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/anthocyanin-food-colors-market",
-      "title": "anthocyanin food colors market",
-      "normalized_title": "anthocyanin food colors",
-      "singular_title": "anthocyanin food color"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/hyperlocal-grocery-delivery-market",
       "title": "hyperlocal grocery delivery market",
       "normalized_title": "hyperlocal grocery delivery",
@@ -133238,18 +133520,6 @@
       "singular_title": "high intensity artificial sweetener"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/cooking-wine-market",
-      "title": "cooking wine market",
-      "normalized_title": "cooking wine",
-      "singular_title": "cooking wine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-service-coffee-market",
-      "title": "food service coffee market",
-      "normalized_title": "food service coffee",
-      "singular_title": "food service coffee"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/plant-based-ham-market",
       "title": "plant based ham market",
       "normalized_title": "plant based ham",
@@ -133278,12 +133548,6 @@
       "title": "ready to eat cups market",
       "normalized_title": "ready eat cups",
       "singular_title": "ready eat cup"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cultured-wheat-flour-market",
-      "title": "cultured wheat flour market",
-      "normalized_title": "cultured wheat flour",
-      "singular_title": "cultured wheat flour"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/demand-and-trend-analysis-of-tortilla-in-western-europe",
@@ -133352,94 +133616,16 @@
       "singular_title": "whole wheat flour korea"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/nata-de-coco-market",
-      "title": "nata de coco market",
-      "normalized_title": "nata de coco",
-      "singular_title": "nata de coco"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/vinegar-and-vinaigrette-market",
       "title": "vinegar and vinaigrette market",
       "normalized_title": "vinegar vinaigrette",
       "singular_title": "vinegar vinaigrette"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/punica-granatum-pomegranate-seed-oil-market",
-      "title": "punica granatum pomegranate seed oil market",
-      "normalized_title": "punica granatum pomegranate seed oil",
-      "singular_title": "punica granatum pomegranate seed oil"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/polysorbate-40-market",
-      "title": "polysorbate 40 market",
-      "normalized_title": "polysorbate 40",
-      "singular_title": "polysorbate 40"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/passion-flower-extract-market",
-      "title": "passion flower extract market",
-      "normalized_title": "passion flower extract",
-      "singular_title": "passion flower extract"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/stearoyl-lactylates-market",
-      "title": "stearoyl lactylates market",
-      "normalized_title": "stearoyl lactylates",
-      "singular_title": "stearoyl lactylate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/saw-palmetto-market",
-      "title": "saw palmetto market",
-      "normalized_title": "saw palmetto",
-      "singular_title": "saw palmetto"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/green-tea-extracts-market",
-      "title": "green tea extracts market",
-      "normalized_title": "green tea extracts",
-      "singular_title": "green tea extract"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/paleo-food-market",
-      "title": "paleo food market",
-      "normalized_title": "paleo food",
-      "singular_title": "paleo food"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/home-baking-ingredients-market",
-      "title": "home baking ingredients market",
-      "normalized_title": "home baking ingredients",
-      "singular_title": "home baking ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-marshmallows-market",
-      "title": "vegan marshmallows market",
-      "normalized_title": "vegan marshmallows",
-      "singular_title": "vegan marshmallow"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/high-ratio-shortening-market",
-      "title": "high ratio shortening market",
-      "normalized_title": "high ratio shortening",
-      "singular_title": "high ratio shortening"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/low-fat-cheese-nutrition-market",
       "title": "low fat cheese nutrition market",
       "normalized_title": "low fat cheese nutrition",
       "singular_title": "low fat cheese nutrition"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pork-flavors-market",
-      "title": "pork flavors market",
-      "normalized_title": "pork flavors",
-      "singular_title": "pork flavor"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/frozen-mackerel-market",
-      "title": "frozen mackerel market",
-      "normalized_title": "frozen mackerel",
-      "singular_title": "frozen mackerel"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/healthy-fat-free-snacks-market",
@@ -133466,40 +133652,10 @@
       "singular_title": "no fat cake"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/no-fat-peanut-butter-market",
-      "title": "no fat peanut butter market",
-      "normalized_title": "no fat peanut butter",
-      "singular_title": "no fat peanut butter"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/paprika-color-market",
-      "title": "paprika color market",
-      "normalized_title": "paprika color",
-      "singular_title": "paprika color"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/medium-chain-triglycerides-market",
-      "title": "medium chain triglycerides market",
-      "normalized_title": "medium chain triglycerides",
-      "singular_title": "medium chain triglyceride"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/natural-pet-food-market",
-      "title": "natural pet food market",
-      "normalized_title": "natural pet food",
-      "singular_title": "natural pet food"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/wagyu-beef-market",
       "title": "wagyu beef market",
       "normalized_title": "wagyu beef",
       "singular_title": "wagyu beef"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-cookies-market",
-      "title": "vegan cookies market",
-      "normalized_title": "vegan cookies",
-      "singular_title": "vegan cooky"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/natural-rosemarine-extract-market",
@@ -133514,28 +133670,10 @@
       "singular_title": "veggie burger"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-desserts-market",
-      "title": "vegan desserts market",
-      "normalized_title": "vegan desserts",
-      "singular_title": "vegan dessert"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-donuts-market",
-      "title": "vegan donuts market",
-      "normalized_title": "vegan donuts",
-      "singular_title": "vegan donut"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/vegetarian-tacos-market",
       "title": "vegetarian tacos market",
       "normalized_title": "vegetarian tacos",
       "singular_title": "vegetarian taco"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vegan-condensed-milk-market",
-      "title": "vegan condensed milk market",
-      "normalized_title": "vegan condensed milk",
-      "singular_title": "vegan condensed milk"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/reflow-oven-market",
@@ -133544,64 +133682,16 @@
       "singular_title": "reflow oven"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/fish-collagen-peptides-market",
-      "title": "fish collagen peptides market",
-      "normalized_title": "fish collagen peptides",
-      "singular_title": "fish collagen peptide"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/pet-food-extrusion-market",
       "title": "pet food extrusion market",
       "normalized_title": "pet food extrusion",
       "singular_title": "pet food extrusion"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/industrial-margarine-market",
-      "title": "industrial margarine market",
-      "normalized_title": "industrial margarine",
-      "singular_title": "industrial margarine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/rendered-poultry-products-market",
-      "title": "rendered poultry products market",
-      "normalized_title": "rendered poultry products",
-      "singular_title": "rendered poultry product"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/organic-edible-oil-market",
-      "title": "organic edible oil market",
-      "normalized_title": "organic edible oil",
-      "singular_title": "organic edible oil"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/plant-based-bars-market",
-      "title": "plant based bars market",
-      "normalized_title": "plant based bars",
-      "singular_title": "plant based bar"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/rice-based-products-market",
-      "title": "rice based products market",
-      "normalized_title": "rice based products",
-      "singular_title": "rice based product"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/whole-grain-salty-snacks-market",
       "title": "whole grain salty snacks market",
       "normalized_title": "whole grain salty snacks",
       "singular_title": "whole grain salty snack"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/compound-horse-feedstuff-market",
-      "title": "compound horse feedstuff market",
-      "normalized_title": "compound horse feedstuff",
-      "singular_title": "compound horse feedstuff"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/acidified-whey-protein-market",
-      "title": "acidified whey protein market",
-      "normalized_title": "acidified whey protein",
-      "singular_title": "acidified whey protein"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/cellular-nutrition-market",
@@ -133676,12 +133766,6 @@
       "singular_title": "powdered cellulose japan"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/craft-soda-market",
-      "title": "craft soda market",
-      "normalized_title": "craft soda",
-      "singular_title": "craft soda"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/powdered-cellulose-industry-analysis-in-korea",
       "title": "powdered cellulose industry analysis in korea",
       "normalized_title": "powdered cellulose korea",
@@ -133694,28 +133778,10 @@
       "singular_title": "powdered cellulose western europe"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/pasta-and-noodles-market",
-      "title": "pasta and noodles market",
-      "normalized_title": "pasta noodles",
-      "singular_title": "pasta noodle"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/sage-essential-oil-market",
-      "title": "sage essential oil market",
-      "normalized_title": "sage essential oil",
-      "singular_title": "sage essential oil"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/concentrated-milk-fat-market",
       "title": "concentrated milk fat market",
       "normalized_title": "concentrated milk fat",
       "singular_title": "concentrated milk fat"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/self-rising-flour-market",
-      "title": "self rising flour market",
-      "normalized_title": "self rising flour",
-      "singular_title": "self rising flour"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/wort-concentrate-market",
@@ -133724,52 +133790,10 @@
       "singular_title": "wort concentrate"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/lactic-butter-market",
-      "title": "lactic butter market",
-      "normalized_title": "lactic butter",
-      "singular_title": "lactic butter"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/juice-concentrate-market",
-      "title": "juice concentrate market",
-      "normalized_title": "juice concentrate",
-      "singular_title": "juice concentrate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hydrolyzed-corn-protein-market",
-      "title": "hydrolyzed corn protein market",
-      "normalized_title": "hydrolyzed corn protein",
-      "singular_title": "hydrolyzed corn protein"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/low-calorie-cream-cheese-market",
-      "title": "low calorie cream cheese market",
-      "normalized_title": "low calorie cream cheese",
-      "singular_title": "low calorie cream cheese"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/lemon-salt-market",
       "title": "lemon salt market",
       "normalized_title": "lemon salt",
       "singular_title": "lemon salt"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hyperlocal-food-delivery",
-      "title": "hyperlocal food delivery",
-      "normalized_title": "hyperlocal food delivery",
-      "singular_title": "hyperlocal food delivery"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/hydrolyzed-egg-market",
-      "title": "hydrolyzed egg market",
-      "normalized_title": "hydrolyzed egg",
-      "singular_title": "hydrolyzed egg"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/immune-health-supplements-market",
-      "title": "immune health supplements market",
-      "normalized_title": "immune health supplements",
-      "singular_title": "immune health supplement"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/feed-amino-acids-market",
@@ -133788,24 +133812,6 @@
       "title": "feed phosphate market",
       "normalized_title": "feed phosphate",
       "singular_title": "feed phosphate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/food-and-beverages-color-fixing-agents-market",
-      "title": "food and beverages color fixing agents market",
-      "normalized_title": "food beverages color fixing agents",
-      "singular_title": "food beverage color fixing agent"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/seaweed-hydrocolloid-market",
-      "title": "seaweed hydrocolloid market",
-      "normalized_title": "seaweed hydrocolloid",
-      "singular_title": "seaweed hydrocolloid"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/seaweed-based-feed-market",
-      "title": "seaweed based feed market",
-      "normalized_title": "seaweed based feed",
-      "singular_title": "seaweed based feed"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/frozen-basil-leaves-market",
@@ -137136,12 +137142,6 @@
       "title": "textural food ingredients market",
       "normalized_title": "textural food ingredients",
       "singular_title": "textural food ingredient"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/rosemary-extracts-market",
-      "title": "rosemary extracts market",
-      "normalized_title": "rosemary extracts",
-      "singular_title": "rosemary extract"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/baobab-powder-market",
@@ -176894,6 +176894,12 @@
       "singular_title": "china first aid"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/travel-intermediaries-business-overview",
+      "title": "travel intermediaries business overview",
+      "normalized_title": "travel intermediaries business overview",
+      "singular_title": "travel intermediary business overview"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/boutique-hotel-sector-outlook",
       "title": "boutique hotel sector outlook",
       "normalized_title": "boutique hotel sector outlook",
@@ -177360,12 +177366,6 @@
       "title": "fast food and quick service restaurant market",
       "normalized_title": "fast food quick service restaurant",
       "singular_title": "fast food quick service restaurant"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/travel-intermediaries-business-overview",
-      "title": "travel intermediaries business overview",
-      "normalized_title": "travel intermediaries business overview",
-      "singular_title": "travel intermediary business overview"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/digital-travel-sector-outlook",
@@ -179628,6 +179628,258 @@
       "title": "tourist disaster response assistance",
       "normalized_title": "tourist disaster response assistance",
       "singular_title": "tourist disaster response assistance"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/breathable-lidding-film-packaging-market",
+      "title": "breathable lidding film packaging market",
+      "normalized_title": "breathable lidding film packaging",
+      "singular_title": "breathable lidding film packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/treatment-pumps-market",
+      "title": "treatment pumps market",
+      "normalized_title": "treatment pumps",
+      "singular_title": "treatment pump"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/topical-drugs-packaging-market",
+      "title": "topical drugs packaging market",
+      "normalized_title": "topical drugs packaging",
+      "singular_title": "topical drug packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thermoplastic-tape-market",
+      "title": "thermoplastic tape market",
+      "normalized_title": "thermoplastic tape",
+      "singular_title": "thermoplastic tape"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thermoforming-machines-market",
+      "title": "thermoforming machines market",
+      "normalized_title": "thermoforming machines",
+      "singular_title": "thermoforming machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thermochromic-labels-market",
+      "title": "thermochromic labels market",
+      "normalized_title": "thermochromic labels",
+      "singular_title": "thermochromic label"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thermal-labels-market",
+      "title": "thermal labels market",
+      "normalized_title": "thermal labels",
+      "singular_title": "thermal label"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/thermal-insulated-bubble-wrap-market",
+      "title": "thermal insulated bubble wrap market",
+      "normalized_title": "thermal insulated bubble wrap",
+      "singular_title": "thermal insulated bubble wrap"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/tape-stretching-line-market",
+      "title": "tape stretching line market",
+      "normalized_title": "tape stretching line",
+      "singular_title": "tape stretching line"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/t-top-closures-market",
+      "title": "t top closures market",
+      "normalized_title": "t top closures",
+      "singular_title": "t top closure"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ice-cream-packaging-market",
+      "title": "ice cream packaging market",
+      "normalized_title": "ice cream packaging",
+      "singular_title": "ice cream packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/sugarcane-fiber-bowls-market",
+      "title": "sugarcane fiber bowls market",
+      "normalized_title": "sugarcane fiber bowls",
+      "singular_title": "sugarcane fiber bowl"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/strip-pack-laminates-market",
+      "title": "strip pack laminates market",
+      "normalized_title": "strip pack laminates",
+      "singular_title": "strip pack laminate"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/strapping-and-banding-equipment-market",
+      "title": "strapping and banding equipment market",
+      "normalized_title": "strapping banding equipment",
+      "singular_title": "strapping banding equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/strapping-supplies-market",
+      "title": "strapping supplies market",
+      "normalized_title": "strapping supplies",
+      "singular_title": "strapping supply"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nanocrystal-packaging-coating-market",
+      "title": "nanocrystal packaging coating market",
+      "normalized_title": "nanocrystal packaging coating",
+      "singular_title": "nanocrystal packaging coating"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/light-density-polyethylene-ldpe-bottles-market",
+      "title": "light density polyethylene ldpe bottles market",
+      "normalized_title": "light density polyethylene ldpe bottles",
+      "singular_title": "light density polyethylene ldpe bottle"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corrugated-plastic-trays-market",
+      "title": "corrugated plastic trays market",
+      "normalized_title": "corrugated plastic trays",
+      "singular_title": "corrugated plastic tray"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/strapping-devices-market",
+      "title": "strapping devices market",
+      "normalized_title": "strapping devices",
+      "singular_title": "strapping device"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/corrugated-bin-boxes-market",
+      "title": "corrugated bin boxes market",
+      "normalized_title": "corrugated bin boxes",
+      "singular_title": "corrugated bin box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/global-sterilization-box-market",
+      "title": "global sterilization box market",
+      "normalized_title": "sterilization box",
+      "singular_title": "sterilization box"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/glue-machine-market",
+      "title": "glue machine market",
+      "normalized_title": "glue machine",
+      "singular_title": "glue machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/commercial-paper-bags-market",
+      "title": "commercial paper bags market",
+      "normalized_title": "commercial paper bags",
+      "singular_title": "commercial paper bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/food-bags-market",
+      "title": "food bags market",
+      "normalized_title": "food bags",
+      "singular_title": "food bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/mono-material-pump-market",
+      "title": "mono material pump market",
+      "normalized_title": "mono material pump",
+      "singular_title": "mono material pump"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/child-resistant-locking-pouches-market",
+      "title": "child resistant locking pouches market",
+      "normalized_title": "child resistant locking pouches",
+      "singular_title": "child resistant locking pouch"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stand-up-zipper-pouches-market",
+      "title": "stand up zipper pouches market",
+      "normalized_title": "stand up zipper pouches",
+      "singular_title": "stand up zipper pouch"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/child-resistant-containers-market",
+      "title": "child resistant containers market",
+      "normalized_title": "child resistant containers",
+      "singular_title": "child resistant container"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/eyeliner-and-kajal-sculpting-pencil-packaging-market",
+      "title": "eyeliner and kajal sculpting pencil packaging market",
+      "normalized_title": "eyeliner kajal sculpting pencil packaging",
+      "singular_title": "eyeliner kajal sculpting pencil packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/catalyst-bins-market",
+      "title": "catalyst bins market",
+      "normalized_title": "catalyst bins",
+      "singular_title": "catalyst bin"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/silicone-release-liners-market",
+      "title": "silicone release liners market",
+      "normalized_title": "silicone release liners",
+      "singular_title": "silicone release liner"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/case-erectors-market",
+      "title": "case erectors market",
+      "normalized_title": "case erectors",
+      "singular_title": "case erector"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/protein-packaging-market",
+      "title": "protein packaging market",
+      "normalized_title": "protein packaging",
+      "singular_title": "protein packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/carbon-black-for-packaging-market",
+      "title": "carbon black for packaging market",
+      "normalized_title": "carbon black packaging",
+      "singular_title": "carbon black packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/seaweed-packaging-market",
+      "title": "seaweed packaging market",
+      "normalized_title": "seaweed packaging",
+      "singular_title": "seaweed packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/box-and-carton-overwrapping-machines-market",
+      "title": "box and carton overwrapping machines market",
+      "normalized_title": "box carton overwrapping machines",
+      "singular_title": "box carton overwrapping machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/craft-bags-market",
+      "title": "craft bags market",
+      "normalized_title": "craft bags",
+      "singular_title": "craft bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bamboo-cups-market",
+      "title": "bamboo cups market",
+      "normalized_title": "bamboo cups",
+      "singular_title": "bamboo cup"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/industrial-bulk-chemical-packaging-market",
+      "title": "industrial bulk chemical packaging market",
+      "normalized_title": "industrial bulk chemical packaging",
+      "singular_title": "industrial bulk chemical packaging"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/bopp-film-market",
+      "title": "bopp film market",
+      "normalized_title": "bopp film",
+      "singular_title": "bopp film"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/counter-bags-market",
+      "title": "counter bags market",
+      "normalized_title": "counter bags",
+      "singular_title": "counter bag"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/anti-static-bubble-pouch-market",
+      "title": "anti static bubble pouch market",
+      "normalized_title": "anti static bubble pouch",
+      "singular_title": "anti static bubble pouch"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/corrugated-wraps-market",
@@ -196988,12 +197240,6 @@
       "singular_title": "united state canada protective packaging"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/nanocrystal-packaging-coating-market",
-      "title": "nanocrystal packaging coating market",
-      "normalized_title": "nanocrystal packaging coating",
-      "singular_title": "nanocrystal packaging coating"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/plantable-packaging-market",
       "title": "plantable packaging market",
       "normalized_title": "plantable packaging",
@@ -197004,12 +197250,6 @@
       "title": "recyclable plastic films market",
       "normalized_title": "recyclable plastic films",
       "singular_title": "recyclable plastic film"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bopp-film-market",
-      "title": "bopp film market",
-      "normalized_title": "bopp film",
-      "singular_title": "bopp film"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/inspection-and-weighing-machine-market",
@@ -197048,18 +197288,6 @@
       "singular_title": "united state paper tube core"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/food-bags-market",
-      "title": "food bags market",
-      "normalized_title": "food bags",
-      "singular_title": "food bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/mono-material-pump-market",
-      "title": "mono material pump market",
-      "normalized_title": "mono material pump",
-      "singular_title": "mono material pump"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/trends-growth-and-opportunity-analysis-of-metal-food-can-in-europe",
       "title": "trends growth and opportunity analysis of metal food can in europe",
       "normalized_title": "trends growth opportunity metal food can europe",
@@ -197070,12 +197298,6 @@
       "title": "united states and canada cold chain packaging market",
       "normalized_title": "united states canada cold chain packaging",
       "singular_title": "united state canada cold chain packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/seaweed-packaging-market",
-      "title": "seaweed packaging market",
-      "normalized_title": "seaweed packaging",
-      "singular_title": "seaweed packaging"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/united-states-jerry-cans-market",
@@ -197090,76 +197312,16 @@
       "singular_title": "india injection moulder"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/light-density-polyethylene-ldpe-bottles-market",
-      "title": "light density polyethylene ldpe bottles market",
-      "normalized_title": "light density polyethylene ldpe bottles",
-      "singular_title": "light density polyethylene ldpe bottle"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/glue-machine-market",
-      "title": "glue machine market",
-      "normalized_title": "glue machine",
-      "singular_title": "glue machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/strip-pack-laminates-market",
-      "title": "strip pack laminates market",
-      "normalized_title": "strip pack laminates",
-      "singular_title": "strip pack laminate"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/eyeliner-and-kajal-sculpting-pencil-packaging-market",
-      "title": "eyeliner and kajal sculpting pencil packaging market",
-      "normalized_title": "eyeliner kajal sculpting pencil packaging",
-      "singular_title": "eyeliner kajal sculpting pencil packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/protein-packaging-market",
-      "title": "protein packaging market",
-      "normalized_title": "protein packaging",
-      "singular_title": "protein packaging"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/light-changing-packaging-inks-market",
       "title": "light changing packaging inks market",
       "normalized_title": "light changing packaging inks",
       "singular_title": "light changing packaging ink"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/anti-static-bubble-pouch-market",
-      "title": "anti static bubble pouch market",
-      "normalized_title": "anti static bubble pouch",
-      "singular_title": "anti static bubble pouch"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/perforated-packaging-market",
       "title": "perforated packaging market",
       "normalized_title": "perforated packaging",
       "singular_title": "perforated packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/bamboo-cups-market",
-      "title": "bamboo cups market",
-      "normalized_title": "bamboo cups",
-      "singular_title": "bamboo cup"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/sugarcane-fiber-bowls-market",
-      "title": "sugarcane fiber bowls market",
-      "normalized_title": "sugarcane fiber bowls",
-      "singular_title": "sugarcane fiber bowl"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/t-top-closures-market",
-      "title": "t top closures market",
-      "normalized_title": "t top closures",
-      "singular_title": "t top closure"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/ice-cream-packaging-market",
-      "title": "ice cream packaging market",
-      "normalized_title": "ice cream packaging",
-      "singular_title": "ice cream packaging"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/heavy-duty-corrugated-packaging-industry-analysis-in-japan",
@@ -197174,18 +197336,6 @@
       "singular_title": "tape dispenser korea"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/thermoplastic-tape-market",
-      "title": "thermoplastic tape market",
-      "normalized_title": "thermoplastic tape",
-      "singular_title": "thermoplastic tape"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/treatment-pumps-market",
-      "title": "treatment pumps market",
-      "normalized_title": "treatment pumps",
-      "singular_title": "treatment pump"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/vinyl-extrusion-equipment-market",
       "title": "vinyl extrusion equipment market",
       "normalized_title": "vinyl extrusion equipment",
@@ -197198,112 +197348,10 @@
       "singular_title": "wall mounted paper napkin dispenser"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/topical-drugs-packaging-market",
-      "title": "topical drugs packaging market",
-      "normalized_title": "topical drugs packaging",
-      "singular_title": "topical drug packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/thermochromic-labels-market",
-      "title": "thermochromic labels market",
-      "normalized_title": "thermochromic labels",
-      "singular_title": "thermochromic label"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/waterproof-packaging-market",
       "title": "waterproof packaging market",
       "normalized_title": "waterproof packaging",
       "singular_title": "waterproof packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/child-resistant-locking-pouches-market",
-      "title": "child resistant locking pouches market",
-      "normalized_title": "child resistant locking pouches",
-      "singular_title": "child resistant locking pouch"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/strapping-supplies-market",
-      "title": "strapping supplies market",
-      "normalized_title": "strapping supplies",
-      "singular_title": "strapping supply"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/craft-bags-market",
-      "title": "craft bags market",
-      "normalized_title": "craft bags",
-      "singular_title": "craft bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/corrugated-bin-boxes-market",
-      "title": "corrugated bin boxes market",
-      "normalized_title": "corrugated bin boxes",
-      "singular_title": "corrugated bin box"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/case-erectors-market",
-      "title": "case erectors market",
-      "normalized_title": "case erectors",
-      "singular_title": "case erector"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/breathable-lidding-film-packaging-market",
-      "title": "breathable lidding film packaging market",
-      "normalized_title": "breathable lidding film packaging",
-      "singular_title": "breathable lidding film packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/counter-bags-market",
-      "title": "counter bags market",
-      "normalized_title": "counter bags",
-      "singular_title": "counter bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/corrugated-plastic-trays-market",
-      "title": "corrugated plastic trays market",
-      "normalized_title": "corrugated plastic trays",
-      "singular_title": "corrugated plastic tray"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/industrial-bulk-chemical-packaging-market",
-      "title": "industrial bulk chemical packaging market",
-      "normalized_title": "industrial bulk chemical packaging",
-      "singular_title": "industrial bulk chemical packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/box-and-carton-overwrapping-machines-market",
-      "title": "box and carton overwrapping machines market",
-      "normalized_title": "box carton overwrapping machines",
-      "singular_title": "box carton overwrapping machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/carbon-black-for-packaging-market",
-      "title": "carbon black for packaging market",
-      "normalized_title": "carbon black packaging",
-      "singular_title": "carbon black packaging"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/child-resistant-containers-market",
-      "title": "child resistant containers market",
-      "normalized_title": "child resistant containers",
-      "singular_title": "child resistant container"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/commercial-paper-bags-market",
-      "title": "commercial paper bags market",
-      "normalized_title": "commercial paper bags",
-      "singular_title": "commercial paper bag"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/stand-up-zipper-pouches-market",
-      "title": "stand up zipper pouches market",
-      "normalized_title": "stand up zipper pouches",
-      "singular_title": "stand up zipper pouch"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/global-sterilization-box-market",
-      "title": "global sterilization box market",
-      "normalized_title": "sterilization box",
-      "singular_title": "sterilization box"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/wheeled-insulated-cooler-market",
@@ -197318,12 +197366,6 @@
       "singular_title": "pet care packaging"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/catalyst-bins-market",
-      "title": "catalyst bins market",
-      "normalized_title": "catalyst bins",
-      "singular_title": "catalyst bin"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/wooden-barrels-market",
       "title": "wooden barrels market",
       "normalized_title": "wooden barrels",
@@ -197336,46 +197378,10 @@
       "singular_title": "catheter tip syringe"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/thermal-insulated-bubble-wrap-market",
-      "title": "thermal insulated bubble wrap market",
-      "normalized_title": "thermal insulated bubble wrap",
-      "singular_title": "thermal insulated bubble wrap"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/wire-cage-pallet-collar-market",
       "title": "wire cage pallet collar market",
       "normalized_title": "wire cage pallet collar",
       "singular_title": "wire cage pallet collar"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/silicone-release-liners-market",
-      "title": "silicone release liners market",
-      "normalized_title": "silicone release liners",
-      "singular_title": "silicone release liner"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/tape-stretching-line-market",
-      "title": "tape stretching line market",
-      "normalized_title": "tape stretching line",
-      "singular_title": "tape stretching line"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/strapping-devices-market",
-      "title": "strapping devices market",
-      "normalized_title": "strapping devices",
-      "singular_title": "strapping device"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/strapping-and-banding-equipment-market",
-      "title": "strapping and banding equipment market",
-      "normalized_title": "strapping banding equipment",
-      "singular_title": "strapping banding equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/thermoforming-machines-market",
-      "title": "thermoforming machines market",
-      "normalized_title": "thermoforming machines",
-      "singular_title": "thermoforming machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/volatile-corrosion-inhibitor-bags-market",
@@ -197394,12 +197400,6 @@
       "title": "paper gummed tape market",
       "normalized_title": "paper gummed tape",
       "singular_title": "paper gummed tape"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/thermal-labels-market",
-      "title": "thermal labels market",
-      "normalized_title": "thermal labels",
-      "singular_title": "thermal label"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/needlecraft-patterns-market",
@@ -206840,6 +206840,72 @@
       "singular_title": "flexible bottle"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/agricultural-mapping-services-market",
+      "title": "agricultural mapping services market",
+      "normalized_title": "agricultural mapping services",
+      "singular_title": "agricultural mapping service"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/motor-testing-equipment-market",
+      "title": "motor testing equipment market",
+      "normalized_title": "motor testing equipment",
+      "singular_title": "motor testing equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/blood-testing-equipment-market",
+      "title": "blood testing equipment market",
+      "normalized_title": "blood testing equipment",
+      "singular_title": "blood testing equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/microplate-instrumentation-and-supplies-market",
+      "title": "microplate instrumentation and supplies market",
+      "normalized_title": "microplate instrumentation supplies",
+      "singular_title": "microplate instrumentation supply"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/dosage-unit-sampling-apparatus-market",
+      "title": "dosage unit sampling apparatus market",
+      "normalized_title": "dosage unit sampling apparatus",
+      "singular_title": "dosage unit sampling apparatus"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/electric-propulsion-thruster-test-equipment-market",
+      "title": "electric propulsion thruster test equipment market",
+      "normalized_title": "electric propulsion thruster test equipment",
+      "singular_title": "electric propulsion thruster test equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/ground-resistance-testers-market",
+      "title": "ground resistance testers market",
+      "normalized_title": "ground resistance testers",
+      "singular_title": "ground resistance tester"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gauss-meter-market",
+      "title": "gauss meter market",
+      "normalized_title": "gauss meter",
+      "singular_title": "gauss meter"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cone-penetrometer-market",
+      "title": "cone penetrometer market",
+      "normalized_title": "cone penetrometer",
+      "singular_title": "cone penetrometer"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/soil-field-testing-equipment-market",
+      "title": "soil field testing equipment market",
+      "normalized_title": "soil field testing equipment",
+      "singular_title": "soil field testing equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/spirometer-market",
+      "title": "spirometer market",
+      "normalized_title": "spirometer",
+      "singular_title": "spirometer"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/heat-stress-monitor-market",
       "title": "heat stress monitor market",
       "normalized_title": "heat stress monitor",
@@ -209228,12 +209294,6 @@
       "singular_title": "hypersonic thermal protection test facility"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/electric-propulsion-thruster-test-equipment-market",
-      "title": "electric propulsion thruster test equipment market",
-      "normalized_title": "electric propulsion thruster test equipment",
-      "singular_title": "electric propulsion thruster test equipment"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/high-speed-serdes-and-pcie-60-70-compliance-test-equipment-market",
       "title": "high speed serdes and pcie 60 70 compliance test equipment market",
       "normalized_title": "high speed serdes pcie 60 70 compliance test equipment",
@@ -210500,12 +210560,6 @@
       "singular_title": "flame ionization detector"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/dosage-unit-sampling-apparatus-market",
-      "title": "dosage unit sampling apparatus market",
-      "normalized_title": "dosage unit sampling apparatus",
-      "singular_title": "dosage unit sampling apparatus"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/lubricant-testing-machine-market",
       "title": "lubricant testing machine market",
       "normalized_title": "lubricant testing machine",
@@ -210638,12 +210692,6 @@
       "singular_title": "viscometer"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/microplate-instrumentation-and-supplies-market",
-      "title": "microplate instrumentation and supplies market",
-      "normalized_title": "microplate instrumentation supplies",
-      "singular_title": "microplate instrumentation supply"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/mechanical-coil-tester-market",
       "title": "mechanical coil tester market",
       "normalized_title": "mechanical coil tester",
@@ -210656,18 +210704,6 @@
       "singular_title": "electrical coil tester"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/soil-field-testing-equipment-market",
-      "title": "soil field testing equipment market",
-      "normalized_title": "soil field testing equipment",
-      "singular_title": "soil field testing equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/spirometer-market",
-      "title": "spirometer market",
-      "normalized_title": "spirometer",
-      "singular_title": "spirometer"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/environmental-test-equipment-market",
       "title": "environmental test equipment market",
       "normalized_title": "environmental test equipment",
@@ -210678,12 +210714,6 @@
       "title": "anemometer market",
       "normalized_title": "anemometer",
       "singular_title": "anemometer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/agricultural-mapping-services-market",
-      "title": "agricultural mapping services market",
-      "normalized_title": "agricultural mapping services",
-      "singular_title": "agricultural mapping service"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/infrared-thermometer-market",
@@ -210726,12 +210756,6 @@
       "title": "material tester market",
       "normalized_title": "material tester",
       "singular_title": "material tester"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/blood-testing-equipment-market",
-      "title": "blood testing equipment market",
-      "normalized_title": "blood testing equipment",
-      "singular_title": "blood testing equipment"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/leak-testing-market",
@@ -210806,34 +210830,10 @@
       "singular_title": "brittleness tester"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/ground-resistance-testers-market",
-      "title": "ground resistance testers market",
-      "normalized_title": "ground resistance testers",
-      "singular_title": "ground resistance tester"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/rubber-testing-equipment-market",
       "title": "rubber testing equipment market",
       "normalized_title": "rubber testing equipment",
       "singular_title": "rubber testing equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cone-penetrometer-market",
-      "title": "cone penetrometer market",
-      "normalized_title": "cone penetrometer",
-      "singular_title": "cone penetrometer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/gauss-meter-market",
-      "title": "gauss meter market",
-      "normalized_title": "gauss meter",
-      "singular_title": "gauss meter"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/motor-testing-equipment-market",
-      "title": "motor testing equipment market",
-      "normalized_title": "motor testing equipment",
-      "singular_title": "motor testing equipment"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/digital-lux-meter-market",
@@ -211674,6 +211674,132 @@
       "title": "optical comparator market",
       "normalized_title": "optical comparator",
       "singular_title": "optical comparator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/wine-racks-market",
+      "title": "wine racks market",
+      "normalized_title": "wine racks",
+      "singular_title": "wine rack"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/universal-milling-machine-market",
+      "title": "universal milling machine market",
+      "normalized_title": "universal milling machine",
+      "singular_title": "universal milling machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/milk-clarifier-market",
+      "title": "milk clarifier market",
+      "normalized_title": "milk clarifier",
+      "singular_title": "milk clarifier"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/pump-condiment-dispensers-market",
+      "title": "pump condiment dispensers market",
+      "normalized_title": "pump condiment dispensers",
+      "singular_title": "pump condiment dispenser"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/poultry-feeder-market",
+      "title": "poultry feeder market",
+      "normalized_title": "poultry feeder",
+      "singular_title": "poultry feeder"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/horse-corral-panels-market",
+      "title": "horse corral panels market",
+      "normalized_title": "horse corral panels",
+      "singular_title": "horse corral panel"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fish-deboning-machine-market",
+      "title": "fish deboning machine market",
+      "normalized_title": "fish deboning machine",
+      "singular_title": "fish deboning machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/beer-glass-chillers-market",
+      "title": "beer glass chillers market",
+      "normalized_title": "beer glass chillers",
+      "singular_title": "beer glass chiller"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/nugget-ice-machines-market",
+      "title": "nugget ice machines market",
+      "normalized_title": "nugget ice machines",
+      "singular_title": "nugget ice machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/tea-processing-equipment-market",
+      "title": "tea processing equipment market",
+      "normalized_title": "tea processing equipment",
+      "singular_title": "tea processing equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/reach-in-refrigerators-market",
+      "title": "reach in refrigerators market",
+      "normalized_title": "reach refrigerators",
+      "singular_title": "reach refrigerator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fresh-fish-gutting-machine-market",
+      "title": "fresh fish gutting machine market",
+      "normalized_title": "fresh fish gutting machine",
+      "singular_title": "fresh fish gutting machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/merchandizing-carts-market",
+      "title": "merchandizing carts market",
+      "normalized_title": "merchandizing carts",
+      "singular_title": "merchandizing cart"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/air-classifying-mill-market",
+      "title": "air classifying mill market",
+      "normalized_title": "air classifying mill",
+      "singular_title": "air classifying mill"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/gas-fittings-and-components-market",
+      "title": "gas fittings and components market",
+      "normalized_title": "gas fittings components",
+      "singular_title": "gas fitting component"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/cow-milking-machine-market",
+      "title": "cow milking machine market",
+      "normalized_title": "cow milking machine",
+      "singular_title": "cow milking machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/prep-refrigerators-market",
+      "title": "prep refrigerators market",
+      "normalized_title": "prep refrigerators",
+      "singular_title": "prep refrigerator"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/alternative-protein-production-equipment-market",
+      "title": "alternative protein production equipment market",
+      "normalized_title": "alternative protein production equipment",
+      "singular_title": "alternative protein production equipment"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/stock-tank-market",
+      "title": "stock tank market",
+      "normalized_title": "stock tank",
+      "singular_title": "stock tank"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/fish-cutting-machine-market",
+      "title": "fish cutting machine market",
+      "normalized_title": "fish cutting machine",
+      "singular_title": "fish cutting machine"
+    },
+    {
+      "url": "https://www.futuremarketinsights.com/reports/vegetable-sorting-machine-market",
+      "title": "vegetable sorting machine market",
+      "normalized_title": "vegetable sorting machine",
+      "singular_title": "vegetable sorting machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/banquet-cabinets-market",
@@ -212984,12 +213110,6 @@
       "singular_title": "demand air fryer eu"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/fresh-fish-gutting-machine-market",
-      "title": "fresh fish gutting machine market",
-      "normalized_title": "fresh fish gutting machine",
-      "singular_title": "fresh fish gutting machine"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/food-holding-and-warming-equipment-market",
       "title": "food holding and warming equipment market",
       "normalized_title": "food holding warming equipment",
@@ -213578,22 +213698,10 @@
       "singular_title": "grain mill grinder"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/horse-corral-panels-market",
-      "title": "horse corral panels market",
-      "normalized_title": "horse corral panels",
-      "singular_title": "horse corral panel"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/electric-brewing-system-market",
       "title": "electric brewing system market",
       "normalized_title": "electric brewing system",
       "singular_title": "electric brewing system"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/stock-tank-market",
-      "title": "stock tank market",
-      "normalized_title": "stock tank",
-      "singular_title": "stock tank"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/juice-extraction-equipment-market",
@@ -213626,12 +213734,6 @@
       "singular_title": "continuous fryer machine"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/milk-clarifier-market",
-      "title": "milk clarifier market",
-      "normalized_title": "milk clarifier",
-      "singular_title": "milk clarifier"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/meat-mincers-market",
       "title": "meat mincers market",
       "normalized_title": "meat mincers",
@@ -213642,12 +213744,6 @@
       "title": "restaurant fryers market",
       "normalized_title": "restaurant fryers",
       "singular_title": "restaurant fryer"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/poultry-feeder-market",
-      "title": "poultry feeder market",
-      "normalized_title": "poultry feeder",
-      "singular_title": "poultry feeder"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/milk-homogenizer-machine-market",
@@ -213716,12 +213812,6 @@
       "singular_title": "smart home based beverage machine"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/alternative-protein-production-equipment-market",
-      "title": "alternative protein production equipment market",
-      "normalized_title": "alternative protein production equipment",
-      "singular_title": "alternative protein production equipment"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/freeze-drying-equipment-market",
       "title": "freeze drying equipment market",
       "normalized_title": "freeze drying equipment",
@@ -213780,18 +213870,6 @@
       "title": "micro winery equipment market",
       "normalized_title": "micro winery equipment",
       "singular_title": "micro winery equipment"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/universal-milling-machine-market",
-      "title": "universal milling machine market",
-      "normalized_title": "universal milling machine",
-      "singular_title": "universal milling machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/wine-racks-market",
-      "title": "wine racks market",
-      "normalized_title": "wine racks",
-      "singular_title": "wine rack"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/commercial-cookers-market",
@@ -213896,22 +213974,10 @@
       "singular_title": "food extruder"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/tea-processing-equipment-market",
-      "title": "tea processing equipment market",
-      "normalized_title": "tea processing equipment",
-      "singular_title": "tea processing equipment"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/thread-milling-machine-market",
       "title": "thread milling machine market",
       "normalized_title": "thread milling machine",
       "singular_title": "thread milling machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/cow-milking-machine-market",
-      "title": "cow milking machine market",
-      "normalized_title": "cow milking machine",
-      "singular_title": "cow milking machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/maize-milling-machine-market",
@@ -213924,12 +213990,6 @@
       "title": "commercial wine dispenser market",
       "normalized_title": "commercial wine dispenser",
       "singular_title": "commercial wine dispenser"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/air-classifying-mill-market",
-      "title": "air classifying mill market",
-      "normalized_title": "air classifying mill",
-      "singular_title": "air classifying mill"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/portable-keg-system-market",
@@ -214028,12 +214088,6 @@
       "singular_title": "countertop blast chiller"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/beer-glass-chillers-market",
-      "title": "beer glass chillers market",
-      "normalized_title": "beer glass chillers",
-      "singular_title": "beer glass chiller"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/commercial-hot-dog-cooker-market",
       "title": "commercial hot dog cooker market",
       "normalized_title": "commercial hot dog cooker",
@@ -214044,12 +214098,6 @@
       "title": "shawarma grill machine market",
       "normalized_title": "shawarma grill machine",
       "singular_title": "shawarma grill machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fish-deboning-machine-market",
-      "title": "fish deboning machine market",
-      "normalized_title": "fish deboning machine",
-      "singular_title": "fish deboning machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/used-commercial-kitchen-equipment-market",
@@ -214098,12 +214146,6 @@
       "title": "flakes making machine market",
       "normalized_title": "flakes making machine",
       "singular_title": "flake making machine"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/fish-cutting-machine-market",
-      "title": "fish cutting machine market",
-      "normalized_title": "fish cutting machine",
-      "singular_title": "fish cutting machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/cashew-processing-machine-market",
@@ -214346,12 +214388,6 @@
       "singular_title": "chicken plucker machine"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/nugget-ice-machines-market",
-      "title": "nugget ice machines market",
-      "normalized_title": "nugget ice machines",
-      "singular_title": "nugget ice machine"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/brewery-equipment-market",
       "title": "brewery equipment market",
       "normalized_title": "brewery equipment",
@@ -214436,12 +214472,6 @@
       "singular_title": "heated shelving part accessory"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/merchandizing-carts-market",
-      "title": "merchandizing carts market",
-      "normalized_title": "merchandizing carts",
-      "singular_title": "merchandizing cart"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/snow-cone-and-commercial-shaved-ice-machines-market",
       "title": "snow cone and commercial shaved ice machines market",
       "normalized_title": "snow cone commercial shaved ice machines",
@@ -214452,12 +214482,6 @@
       "title": "ice cream service supplies market",
       "normalized_title": "ice cream service supplies",
       "singular_title": "ice cream service supply"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/gas-fittings-and-components-market",
-      "title": "gas fittings and components market",
-      "normalized_title": "gas fittings components",
-      "singular_title": "gas fitting component"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/merchandizing-refrigerators-market",
@@ -214496,18 +214520,6 @@
       "singular_title": "remote cooled cube ice machine"
     },
     {
-      "url": "https://www.futuremarketinsights.com/reports/reach-in-refrigerators-market",
-      "title": "reach in refrigerators market",
-      "normalized_title": "reach refrigerators",
-      "singular_title": "reach refrigerator"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/prep-refrigerators-market",
-      "title": "prep refrigerators market",
-      "normalized_title": "prep refrigerators",
-      "singular_title": "prep refrigerator"
-    },
-    {
       "url": "https://www.futuremarketinsights.com/reports/steam-tables-and-food-wells-market",
       "title": "steam tables and food wells market",
       "normalized_title": "steam tables food wells",
@@ -214524,18 +214536,6 @@
       "title": "underbar sinks market",
       "normalized_title": "underbar sinks",
       "singular_title": "underbar sink"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/pump-condiment-dispensers-market",
-      "title": "pump condiment dispensers market",
-      "normalized_title": "pump condiment dispensers",
-      "singular_title": "pump condiment dispenser"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/vegetable-sorting-machine-market",
-      "title": "vegetable sorting machine market",
-      "normalized_title": "vegetable sorting machine",
-      "singular_title": "vegetable sorting machine"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/indoor-smokehouses-and-pig-roasters-market",
