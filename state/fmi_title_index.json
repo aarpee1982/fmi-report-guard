@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-25T09:00:04.771665+00:00",
+  "refreshed_at": "2026-12-26T08:39:09.074375+00:00",
   "titles": [
     {
       "url": "https://www.futuremarketinsights.com/reports/textile-recycling-market",
@@ -139592,6 +139592,12 @@
       "singular_title": "soil testing inspection certification"
     },
     {
+      "url": "https://www.futuremarketinsights.com/reports/advanced-biofuels-market",
+      "title": "advanced biofuels market",
+      "normalized_title": "advanced biofuels",
+      "singular_title": "advanced biofuel"
+    },
+    {
       "url": "https://www.futuremarketinsights.com/reports/battery-leasing-service-market",
       "title": "battery leasing service market",
       "normalized_title": "battery leasing service",
@@ -140670,12 +140676,6 @@
       "title": "cng tanks cylinders market",
       "normalized_title": "cng tanks cylinders",
       "singular_title": "cng tank cylinder"
-    },
-    {
-      "url": "https://www.futuremarketinsights.com/reports/advanced-biofuels-market",
-      "title": "advanced biofuels market",
-      "normalized_title": "advanced biofuels",
-      "singular_title": "advanced biofuel"
     },
     {
       "url": "https://www.futuremarketinsights.com/reports/oil-and-gas-analytics-market",
